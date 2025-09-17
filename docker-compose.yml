@@ -1,0 +1,93 @@
+services:
+  mysql_service:
+    container_name: mysql_service
+    build: ./database_service
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    environment:
+      MYSQL_ROOT_PASSWORD: Diyeph1@
+      MYSQL_DATABASE: foody_crawl
+    ports:
+      - "3307:3306"
+    volumes:
+      - ./database_service/init_db:/docker-entrypoint-initdb.d
+      - mysql_data:/var/lib/mysql
+    networks:
+      - app-network
+
+  data_crawling_service:
+    build: ./data_crawling_service
+    container_name: data_crawling_service
+    environment:
+      - TZ=Asia/Ho_Chi_Minh
+    volumes:
+      - ./landing_zone:/app/landing_zone
+    ports:
+      - "8000:8000"
+    networks:
+      - app-network
+
+  data_ingestion_service:
+    build: ./data_ingestion_service
+    container_name: data_ingestion_service
+    volumes:
+      - ./landing_zone:/app/landing_zone
+    depends_on:
+      - database_api_service
+    environment:
+      - TZ=Asia/Ho_Chi_Minh
+      - DB_API_URL=http://gateway:8080
+    networks:
+      - app-network
+
+  database_api_service:
+    build: ./database_api_service
+    container_name: database_api_service
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8001/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    environment:
+      - TZ=Asia/Ho_Chi_Minh
+      - DB_USER=root
+      - DB_PASSWORD=Diyeph1@
+      - DB_HOST=mysql_service
+      - DB_PORT=3306
+      - DB_NAME=foody_crawl
+    ports:
+      - "8001:8001"
+    depends_on:
+      mysql_service:
+        condition: service_healthy
+    networks:
+      - app-network
+
+  frontend_service:
+    build: ./frontend_service
+    container_name: frontend_service
+    depends_on:
+      - gateway
+    networks:
+      - app-network
+
+  gateway:
+    build: ./gateway
+    container_name: gateway
+    ports:
+      - "8080:8080"
+    depends_on:
+      - database_api_service
+      - data_crawling_service
+    networks:
+      - app-network
+
+volumes:
+  mysql_data:
+
+networks:
+  app-network:
+    driver: bridge

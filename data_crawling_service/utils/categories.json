@@ -1,0 +1,27 @@
+[
+    {
+        "id": 5,
+        "value": "karaoke",
+        "name": "Karaoke"
+    },
+    {
+        "id": 8,
+        "value": "billiards",
+        "name": "Billiards"
+    },
+    {
+        "id": 13,
+        "value": "giai-tri",
+        "name": "Rạp chiếu phim"
+    },
+    {
+        "id": 23,
+        "value": "san-khau",
+        "name": "Sân khấu"
+    },
+    {
+        "id": 25,
+        "value": "khu-choi-game",
+        "name": "Khu chơi Game"
+    }
+]

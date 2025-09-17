@@ -1,0 +1,4749 @@
+[
+  {
+    "Id": 217,
+    "CountryId": 86,
+    "Name": "TP. HCM",
+    "UrlRewriteName": "ho-chi-minh",
+    "Selected": false,
+    "RestaurantCount": 233380,
+    "ReviewCount": 665203,
+    "DisplayName": "TP. HCM",
+    "DisplayNameEn": "HCM City",
+    "RegionId": 1,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": true,
+    "Url": "/ho-chi-minh",
+    "Districts": [
+      {
+        "Id": 1,
+        "Name": "Quận 1",
+        "CityId": 217
+      },
+      {
+        "Id": 4,
+        "Name": "Quận 2",
+        "CityId": 217
+      },
+      {
+        "Id": 5,
+        "Name": "Quận 3",
+        "CityId": 217
+      },
+      {
+        "Id": 6,
+        "Name": "Quận 4",
+        "CityId": 217
+      },
+      {
+        "Id": 7,
+        "Name": "Quận 5",
+        "CityId": 217
+      },
+      {
+        "Id": 8,
+        "Name": "Quận 6",
+        "CityId": 217
+      },
+      {
+        "Id": 9,
+        "Name": "Quận 7",
+        "CityId": 217
+      },
+      {
+        "Id": 10,
+        "Name": "Quận 8",
+        "CityId": 217
+      },
+      {
+        "Id": 11,
+        "Name": "Quận 9",
+        "CityId": 217
+      },
+      {
+        "Id": 12,
+        "Name": "Quận 10",
+        "CityId": 217
+      },
+      {
+        "Id": 13,
+        "Name": "Quận 11",
+        "CityId": 217
+      },
+      {
+        "Id": 14,
+        "Name": "Quận 12",
+        "CityId": 217
+      },
+      {
+        "Id": 15,
+        "Name": "Quận Bình Thạnh",
+        "CityId": 217
+      },
+      {
+        "Id": 16,
+        "Name": "Quận Tân Bình",
+        "CityId": 217
+      },
+      {
+        "Id": 17,
+        "Name": "Quận Phú Nhuận",
+        "CityId": 217
+      },
+      {
+        "Id": 19,
+        "Name": "Quận Tân Phú",
+        "CityId": 217
+      },
+      {
+        "Id": 2,
+        "Name": "Quận Gò Vấp",
+        "CityId": 217
+      },
+      {
+        "Id": 18,
+        "Name": "Quận Bình Tân",
+        "CityId": 217
+      },
+      {
+        "Id": 693,
+        "Name": "Tp. Thủ Đức",
+        "CityId": 217
+      },
+      {
+        "Id": 696,
+        "Name": "Huyện Bình Chánh",
+        "CityId": 217
+      },
+      {
+        "Id": 699,
+        "Name": "Huyện Nhà Bè",
+        "CityId": 217
+      },
+      {
+        "Id": 695,
+        "Name": "Huyện Hóc Môn",
+        "CityId": 217
+      },
+      {
+        "Id": 694,
+        "Name": "Huyện Củ Chi",
+        "CityId": 217
+      },
+      {
+        "Id": 698,
+        "Name": "Huyện Cần Giờ",
+        "CityId": 217
+      }
+    ]
+  },
+  {
+    "Id": 218,
+    "CountryId": 86,
+    "Name": "Hà Nội",
+    "UrlRewriteName": "ha-noi",
+    "Selected": true,
+    "RestaurantCount": 134606,
+    "ReviewCount": 282337,
+    "DisplayName": "Hà Nội",
+    "DisplayNameEn": "Ha Noi City",
+    "RegionId": 1,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/ha-noi",
+    "Districts": [
+      {
+        "Id": 20,
+        "Name": "Quận Ba Đình",
+        "CityId": 218
+      },
+      {
+        "Id": 690,
+        "Name": "Quận Bắc Từ Liêm",
+        "CityId": 218
+      },
+      {
+        "Id": 21,
+        "Name": "Quận Cầu Giấy",
+        "CityId": 218
+      },
+      {
+        "Id": 22,
+        "Name": "Quận Đống Đa",
+        "CityId": 218
+      },
+      {
+        "Id": 23,
+        "Name": "Quận Hà Đông",
+        "CityId": 218
+      },
+      {
+        "Id": 24,
+        "Name": "Quận Hai Bà Trưng",
+        "CityId": 218
+      },
+      {
+        "Id": 25,
+        "Name": "Quận Hoàn Kiếm",
+        "CityId": 218
+      },
+      {
+        "Id": 26,
+        "Name": "Quận Hoàng Mai",
+        "CityId": 218
+      },
+      {
+        "Id": 27,
+        "Name": "Quận Long Biên",
+        "CityId": 218
+      },
+      {
+        "Id": 945,
+        "Name": "Quận Nam Từ Liêm",
+        "CityId": 218
+      },
+      {
+        "Id": 28,
+        "Name": "Quận Tây Hồ",
+        "CityId": 218
+      },
+      {
+        "Id": 29,
+        "Name": "Quận Thanh Xuân",
+        "CityId": 218
+      },
+      {
+        "Id": 692,
+        "Name": "Thị Xã Sơn Tây",
+        "CityId": 218
+      },
+      {
+        "Id": 674,
+        "Name": "Huyện Ba Vì",
+        "CityId": 218
+      },
+      {
+        "Id": 675,
+        "Name": "Huyện Chương Mỹ",
+        "CityId": 218
+      },
+      {
+        "Id": 676,
+        "Name": "Huyện Đan Phượng",
+        "CityId": 218
+      },
+      {
+        "Id": 677,
+        "Name": "Huyện Đông Anh",
+        "CityId": 218
+      },
+      {
+        "Id": 678,
+        "Name": "Huyện Gia Lâm",
+        "CityId": 218
+      },
+      {
+        "Id": 679,
+        "Name": "Huyện Hoài Đức",
+        "CityId": 218
+      },
+      {
+        "Id": 680,
+        "Name": "Huyện Mê Linh",
+        "CityId": 218
+      },
+      {
+        "Id": 681,
+        "Name": "Huyện Mỹ Đức",
+        "CityId": 218
+      },
+      {
+        "Id": 682,
+        "Name": "Huyện Phú Xuyên",
+        "CityId": 218
+      },
+      {
+        "Id": 683,
+        "Name": "Huyện Phúc Thọ",
+        "CityId": 218
+      },
+      {
+        "Id": 684,
+        "Name": "Huyện Quốc Oai",
+        "CityId": 218
+      },
+      {
+        "Id": 685,
+        "Name": "Huyện Sóc Sơn",
+        "CityId": 218
+      },
+      {
+        "Id": 686,
+        "Name": "Huyện Thạch Thất",
+        "CityId": 218
+      },
+      {
+        "Id": 687,
+        "Name": "Huyện Thanh Oai",
+        "CityId": 218
+      },
+      {
+        "Id": 688,
+        "Name": "Huyện Thanh Trì",
+        "CityId": 218
+      },
+      {
+        "Id": 689,
+        "Name": "Huyện Thường Tín",
+        "CityId": 218
+      },
+      {
+        "Id": 691,
+        "Name": "Huyện Ứng Hòa",
+        "CityId": 218
+      }
+    ]
+  },
+  {
+    "Id": 219,
+    "CountryId": 86,
+    "Name": "Đà Nẵng",
+    "UrlRewriteName": "da-nang",
+    "Selected": false,
+    "RestaurantCount": 35556,
+    "ReviewCount": 113127,
+    "DisplayName": "Đà Nẵng",
+    "DisplayNameEn": "Da Nang City",
+    "RegionId": 1,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/da-nang",
+    "Districts": [
+      {
+        "Id": 32,
+        "Name": "Quận Liên Chiểu",
+        "CityId": 219
+      },
+      {
+        "Id": 33,
+        "Name": "Quận Ngũ Hành Sơn",
+        "CityId": 219
+      },
+      {
+        "Id": 34,
+        "Name": "Quận Sơn Trà",
+        "CityId": 219
+      },
+      {
+        "Id": 35,
+        "Name": "Quận Thanh Khê",
+        "CityId": 219
+      },
+      {
+        "Id": 158,
+        "Name": "Huyện Hòa Vang",
+        "CityId": 219
+      },
+      {
+        "Id": 30,
+        "Name": "Quận Cẩm Lệ",
+        "CityId": 219
+      },
+      {
+        "Id": 31,
+        "Name": "Quận Hải Châu",
+        "CityId": 219
+      },
+      {
+        "Id": 159,
+        "Name": "Huyện Hoàng Sa",
+        "CityId": 219
+      }
+    ]
+  },
+  {
+    "Id": 221,
+    "CountryId": 86,
+    "Name": "Cần Thơ",
+    "UrlRewriteName": "can-tho",
+    "Selected": false,
+    "RestaurantCount": 14210,
+    "ReviewCount": 46886,
+    "DisplayName": "Cần Thơ",
+    "DisplayNameEn": "Can Tho City",
+    "RegionId": 1,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/can-tho",
+    "Districts": [
+      {
+        "Id": 119,
+        "Name": "Huyện Cờ Đỏ",
+        "CityId": 221
+      },
+      {
+        "Id": 118,
+        "Name": "Huyện Phong Điền",
+        "CityId": 221
+      },
+      {
+        "Id": 120,
+        "Name": "Huyện Thới Lai",
+        "CityId": 221
+      },
+      {
+        "Id": 121,
+        "Name": "Huyện Vĩnh Thạnh",
+        "CityId": 221
+      },
+      {
+        "Id": 44,
+        "Name": "Quận Bình Thủy",
+        "CityId": 221
+      },
+      {
+        "Id": 45,
+        "Name": "Quận Cái Răng",
+        "CityId": 221
+      },
+      {
+        "Id": 43,
+        "Name": "Quận Ninh Kiều",
+        "CityId": 221
+      },
+      {
+        "Id": 46,
+        "Name": "Quận Ô Môn",
+        "CityId": 221
+      },
+      {
+        "Id": 47,
+        "Name": "Quận Thốt Nốt",
+        "CityId": 221
+      },
+      {
+        "Id": 117,
+        "Name": "Hưng Phú",
+        "CityId": 221
+      }
+    ]
+  },
+  {
+    "Id": 248,
+    "CountryId": 86,
+    "Name": "Khánh Hoà",
+    "UrlRewriteName": "khanh-hoa",
+    "Selected": false,
+    "RestaurantCount": 11237,
+    "ReviewCount": 25070,
+    "DisplayName": "Khánh Hoà",
+    "DisplayNameEn": "Khanh Hoa",
+    "RegionId": 1,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/khanh-hoa",
+    "Districts": [
+      {
+        "Id": 386,
+        "Name": "Tp. Nha Trang",
+        "CityId": 248
+      },
+      {
+        "Id": 387,
+        "Name": "Tp. Cam Ranh",
+        "CityId": 248
+      },
+      {
+        "Id": 389,
+        "Name": "Thị Xã Ninh Hòa",
+        "CityId": 248
+      },
+      {
+        "Id": 393,
+        "Name": "Huyện Cam Lâm",
+        "CityId": 248
+      },
+      {
+        "Id": 390,
+        "Name": "Huyện Diên Khánh",
+        "CityId": 248
+      },
+      {
+        "Id": 392,
+        "Name": "Huyện Khánh Sơn",
+        "CityId": 248
+      },
+      {
+        "Id": 391,
+        "Name": "Huyện Khánh Vĩnh",
+        "CityId": 248
+      },
+      {
+        "Id": 394,
+        "Name": "Huyện Trường Sa",
+        "CityId": 248
+      },
+      {
+        "Id": 388,
+        "Name": "Huyện Vạn Ninh",
+        "CityId": 248
+      }
+    ]
+  },
+  {
+    "Id": 223,
+    "CountryId": 86,
+    "Name": "Vũng Tàu",
+    "UrlRewriteName": "vung-tau",
+    "Selected": false,
+    "RestaurantCount": 8996,
+    "ReviewCount": 20888,
+    "DisplayName": "Vũng Tàu",
+    "DisplayNameEn": "Vung Tau",
+    "RegionId": 1,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/vung-tau",
+    "Districts": [
+      {
+        "Id": 58,
+        "Name": "Tp. Vũng Tàu",
+        "CityId": 223
+      },
+      {
+        "Id": 59,
+        "Name": "Tp. Bà Rịa",
+        "CityId": 223
+      },
+      {
+        "Id": 64,
+        "Name": "Thị Xã Phú Mỹ",
+        "CityId": 223
+      },
+      {
+        "Id": 61,
+        "Name": "Huyện Côn Đảo",
+        "CityId": 223
+      },
+      {
+        "Id": 702,
+        "Name": "Huyện Long Thành",
+        "CityId": 223
+      },
+      {
+        "Id": 65,
+        "Name": "Huyện Xuyên Mộc",
+        "CityId": 223
+      },
+      {
+        "Id": 62,
+        "Name": "Huyện Long Điền",
+        "CityId": 223
+      },
+      {
+        "Id": 60,
+        "Name": "Huyện Châu Đức",
+        "CityId": 223
+      },
+      {
+        "Id": 63,
+        "Name": "Huyện Đất Đỏ",
+        "CityId": 223
+      }
+    ]
+  },
+  {
+    "Id": 220,
+    "CountryId": 86,
+    "Name": "Hải Phòng",
+    "UrlRewriteName": "hai-phong",
+    "Selected": false,
+    "RestaurantCount": 14308,
+    "ReviewCount": 28179,
+    "DisplayName": "Hải Phòng",
+    "DisplayNameEn": "Hai Phong City",
+    "RegionId": 1,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/hai-phong",
+    "Districts": [
+      {
+        "Id": 37,
+        "Name": "Quận Đồ Sơn",
+        "CityId": 220
+      },
+      {
+        "Id": 36,
+        "Name": "Quận Dương Kinh",
+        "CityId": 220
+      },
+      {
+        "Id": 38,
+        "Name": "Quận Hải An",
+        "CityId": 220
+      },
+      {
+        "Id": 40,
+        "Name": "Quận Hồng Bàng",
+        "CityId": 220
+      },
+      {
+        "Id": 39,
+        "Name": "Quận Kiến An",
+        "CityId": 220
+      },
+      {
+        "Id": 42,
+        "Name": "Quận Lê Chân",
+        "CityId": 220
+      },
+      {
+        "Id": 41,
+        "Name": "Quận Ngô Quyền",
+        "CityId": 220
+      },
+      {
+        "Id": 109,
+        "Name": "Huyện An Dương",
+        "CityId": 220
+      },
+      {
+        "Id": 110,
+        "Name": "Huyện An Lão",
+        "CityId": 220
+      },
+      {
+        "Id": 111,
+        "Name": "Huyện Đảo Bạch Long Vĩ",
+        "CityId": 220
+      },
+      {
+        "Id": 112,
+        "Name": "Huyện Đảo Cát Hải",
+        "CityId": 220
+      },
+      {
+        "Id": 113,
+        "Name": "Huyện Kiến Thụy",
+        "CityId": 220
+      },
+      {
+        "Id": 116,
+        "Name": "Huyện Thủy Nguyên",
+        "CityId": 220
+      },
+      {
+        "Id": 114,
+        "Name": "Huyện Tiên Lãng",
+        "CityId": 220
+      },
+      {
+        "Id": 115,
+        "Name": "Huyện Vĩnh Bảo",
+        "CityId": 220
+      }
+    ]
+  },
+  {
+    "Id": 233,
+    "CountryId": 86,
+    "Name": "Bình Thuận",
+    "UrlRewriteName": "binh-thuan",
+    "Selected": false,
+    "RestaurantCount": 4251,
+    "ReviewCount": 8777,
+    "DisplayName": "Bình Thuận",
+    "DisplayNameEn": "Binh Thuan",
+    "RegionId": 1,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/binh-thuan",
+    "Districts": [
+      {
+        "Id": 142,
+        "Name": "Huyện Bắc Bình",
+        "CityId": 233
+      },
+      {
+        "Id": 147,
+        "Name": "Huyện Đức Linh",
+        "CityId": 233
+      },
+      {
+        "Id": 146,
+        "Name": "Huyện Hàm Tân",
+        "CityId": 233
+      },
+      {
+        "Id": 143,
+        "Name": "Huyện Hàm Thuận Bắc",
+        "CityId": 233
+      },
+      {
+        "Id": 144,
+        "Name": "Huyện Hàm Thuận Nam",
+        "CityId": 233
+      },
+      {
+        "Id": 148,
+        "Name": "Huyện Phú Quý",
+        "CityId": 233
+      },
+      {
+        "Id": 145,
+        "Name": "Huyện Tánh Linh",
+        "CityId": 233
+      },
+      {
+        "Id": 141,
+        "Name": "Huyện Tuy Phong",
+        "CityId": 233
+      },
+      {
+        "Id": 139,
+        "Name": "Tp. Phan Thiết",
+        "CityId": 233
+      },
+      {
+        "Id": 140,
+        "Name": "Thị Xã La Gi",
+        "CityId": 233
+      }
+    ]
+  },
+  {
+    "Id": 254,
+    "CountryId": 86,
+    "Name": "Lâm Đồng",
+    "UrlRewriteName": "lam-dong",
+    "Selected": false,
+    "RestaurantCount": 7623,
+    "ReviewCount": 28916,
+    "DisplayName": "Lâm Đồng",
+    "DisplayNameEn": "Lam Dong",
+    "RegionId": 1,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/lam-dong",
+    "Districts": [
+      {
+        "Id": 255,
+        "Name": "Huyện Lạc Dương",
+        "CityId": 254
+      },
+      {
+        "Id": 256,
+        "Name": "Huyện Lâm Hà",
+        "CityId": 254
+      },
+      {
+        "Id": 257,
+        "Name": "Huyện Đức Trọng",
+        "CityId": 254
+      },
+      {
+        "Id": 247,
+        "Name": "Thành Phố Bảo Lộc",
+        "CityId": 254
+      },
+      {
+        "Id": 246,
+        "Name": "Thành Phố Đà Lạt",
+        "CityId": 254
+      },
+      {
+        "Id": 248,
+        "Name": "Huyện Bảo Lâm",
+        "CityId": 254
+      },
+      {
+        "Id": 249,
+        "Name": "Huyện Cát Tiên",
+        "CityId": 254
+      },
+      {
+        "Id": 252,
+        "Name": "Huyện Đạ Huoai",
+        "CityId": 254
+      },
+      {
+        "Id": 253,
+        "Name": "Huyện Đạ Tẻh",
+        "CityId": 254
+      },
+      {
+        "Id": 251,
+        "Name": "Huyện Đam Rông",
+        "CityId": 254
+      },
+      {
+        "Id": 250,
+        "Name": "Huyện Di Linh",
+        "CityId": 254
+      },
+      {
+        "Id": 254,
+        "Name": "Huyện Đơn Dương",
+        "CityId": 254
+      }
+    ]
+  },
+  {
+    "Id": 256,
+    "CountryId": 86,
+    "Name": "Nam Định",
+    "UrlRewriteName": "nam-dinh",
+    "Selected": false,
+    "RestaurantCount": 2250,
+    "ReviewCount": 847,
+    "DisplayName": "Nam Định",
+    "DisplayNameEn": "Nam Dinh",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/nam-dinh",
+    "Districts": [
+      {
+        "Id": 527,
+        "Name": "Tp. Nam Định",
+        "CityId": 256
+      },
+      {
+        "Id": 528,
+        "Name": "Huyện Giao Thủy",
+        "CityId": 256
+      },
+      {
+        "Id": 529,
+        "Name": "Huyện Hải Hậu",
+        "CityId": 256
+      },
+      {
+        "Id": 530,
+        "Name": "Huyện Mỹ Lộc",
+        "CityId": 256
+      },
+      {
+        "Id": 531,
+        "Name": "Huyện Nam Trực",
+        "CityId": 256
+      },
+      {
+        "Id": 532,
+        "Name": "Huyện Nghĩa Hưng",
+        "CityId": 256
+      },
+      {
+        "Id": 533,
+        "Name": "Huyện Trực Ninh",
+        "CityId": 256
+      },
+      {
+        "Id": 534,
+        "Name": "Huyện Vụ Bản",
+        "CityId": 256
+      },
+      {
+        "Id": 535,
+        "Name": "Huyện Xuân Trường",
+        "CityId": 256
+      },
+      {
+        "Id": 536,
+        "Name": "Huyện Ý Yên",
+        "CityId": 256
+      }
+    ]
+  },
+  {
+    "Id": 274,
+    "CountryId": 86,
+    "Name": "Tiền Giang",
+    "UrlRewriteName": "tien-giang",
+    "Selected": false,
+    "RestaurantCount": 2913,
+    "ReviewCount": 3273,
+    "DisplayName": "Tiền Giang",
+    "DisplayNameEn": "Tien Giang",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/tien-giang",
+    "Districts": [
+      {
+        "Id": 271,
+        "Name": "Thành Phố Mỹ Tho",
+        "CityId": 274
+      },
+      {
+        "Id": 272,
+        "Name": "Thị Xã Gò Công",
+        "CityId": 274
+      },
+      {
+        "Id": 273,
+        "Name": "Huyện Gò Công Đông",
+        "CityId": 274
+      },
+      {
+        "Id": 274,
+        "Name": "Huyện Gò Công Tây",
+        "CityId": 274
+      },
+      {
+        "Id": 275,
+        "Name": "Huyện Chợ Gạo",
+        "CityId": 274
+      },
+      {
+        "Id": 276,
+        "Name": "Huyện Châu Thành",
+        "CityId": 274
+      },
+      {
+        "Id": 277,
+        "Name": "Huyện Tân Phước",
+        "CityId": 274
+      },
+      {
+        "Id": 278,
+        "Name": "Thị Xã Cai Lậy",
+        "CityId": 274
+      },
+      {
+        "Id": 279,
+        "Name": "Huyện Cái Bè",
+        "CityId": 274
+      },
+      {
+        "Id": 280,
+        "Name": "Huyện Tân Phú Đông",
+        "CityId": 274
+      },
+      {
+        "Id": 1273,
+        "Name": "Huyện Cai Lậy",
+        "CityId": 274
+      }
+    ]
+  },
+  {
+    "Id": 460,
+    "CountryId": 86,
+    "Name": "Phú Quốc",
+    "UrlRewriteName": "phu-quoc",
+    "Selected": false,
+    "RestaurantCount": 1050,
+    "ReviewCount": 8046,
+    "DisplayName": "Phú Quốc",
+    "DisplayNameEn": "Phu Quoc",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/phu-quoc",
+    "Districts": [
+      {
+        "Id": 1219,
+        "Name": "Phú Quốc",
+        "CityId": 460
+      }
+    ]
+  },
+  {
+    "Id": 250,
+    "CountryId": 86,
+    "Name": "Kon Tum",
+    "UrlRewriteName": "kon-tum",
+    "Selected": false,
+    "RestaurantCount": 744,
+    "ReviewCount": 726,
+    "DisplayName": "Kon Tum",
+    "DisplayNameEn": "Kon Tum",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/kon-tum",
+    "Districts": [
+      {
+        "Id": 412,
+        "Name": "Thành Phố Kon Tum",
+        "CityId": 250
+      },
+      {
+        "Id": 413,
+        "Name": "Huyện Đắk Glei",
+        "CityId": 250
+      },
+      {
+        "Id": 414,
+        "Name": "Huyện Đắk Hà",
+        "CityId": 250
+      },
+      {
+        "Id": 415,
+        "Name": "Huyện Đắk Tô",
+        "CityId": 250
+      },
+      {
+        "Id": 416,
+        "Name": "Huyện Kon Plông",
+        "CityId": 250
+      },
+      {
+        "Id": 417,
+        "Name": "Huyện Kon Rẫy",
+        "CityId": 250
+      },
+      {
+        "Id": 418,
+        "Name": "Huyện Ngọc Hồi",
+        "CityId": 250
+      },
+      {
+        "Id": 419,
+        "Name": "Huyện Sa Thầy",
+        "CityId": 250
+      },
+      {
+        "Id": 420,
+        "Name": "Huyện Tu Mơ Rông",
+        "CityId": 250
+      },
+      {
+        "Id": 1264,
+        "Name": "Huyện Ia H' Drai",
+        "CityId": 250
+      }
+    ]
+  },
+  {
+    "Id": 222,
+    "CountryId": 86,
+    "Name": "Đồng Nai",
+    "UrlRewriteName": "dong-nai",
+    "Selected": false,
+    "RestaurantCount": 17723,
+    "ReviewCount": 13745,
+    "DisplayName": "Đồng Nai",
+    "DisplayNameEn": "Dong Nai",
+    "RegionId": 1,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/dong-nai",
+    "Districts": [
+      {
+        "Id": 48,
+        "Name": "Huyện Định Quán",
+        "CityId": 222
+      },
+      {
+        "Id": 49,
+        "Name": "Huyện Long Thành",
+        "CityId": 222
+      },
+      {
+        "Id": 50,
+        "Name": "Huyện Xuân Lộc",
+        "CityId": 222
+      },
+      {
+        "Id": 51,
+        "Name": "Huyện Vĩnh Cửu",
+        "CityId": 222
+      },
+      {
+        "Id": 52,
+        "Name": "Huyện Trảng Bom",
+        "CityId": 222
+      },
+      {
+        "Id": 53,
+        "Name": "Huyện Thống Nhất",
+        "CityId": 222
+      },
+      {
+        "Id": 55,
+        "Name": "Huyện Nhơn Trạch",
+        "CityId": 222
+      },
+      {
+        "Id": 56,
+        "Name": "Huyện Cẩm Mỹ",
+        "CityId": 222
+      },
+      {
+        "Id": 57,
+        "Name": "Thành Phố Biên Hòa",
+        "CityId": 222
+      },
+      {
+        "Id": 66,
+        "Name": "Thị Xã Long Khánh",
+        "CityId": 222
+      },
+      {
+        "Id": 67,
+        "Name": "Huyện Tân Phú",
+        "CityId": 222
+      }
+    ]
+  },
+  {
+    "Id": 265,
+    "CountryId": 86,
+    "Name": "Quảng Ninh",
+    "UrlRewriteName": "quang-ninh",
+    "Selected": false,
+    "RestaurantCount": 5837,
+    "ReviewCount": 6669,
+    "DisplayName": "Quảng Ninh",
+    "DisplayNameEn": "Quang Ninh",
+    "RegionId": 1,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/quang-ninh",
+    "Districts": [
+      {
+        "Id": 547,
+        "Name": "Tp. Hạ Long",
+        "CityId": 265
+      },
+      {
+        "Id": 550,
+        "Name": "Tp. Uông Bí",
+        "CityId": 265
+      },
+      {
+        "Id": 549,
+        "Name": "Tp. Cẩm Phả",
+        "CityId": 265
+      },
+      {
+        "Id": 548,
+        "Name": "Tp. Móng Cái",
+        "CityId": 265
+      },
+      {
+        "Id": 560,
+        "Name": "Thị Xã Quảng Yên",
+        "CityId": 265
+      },
+      {
+        "Id": 555,
+        "Name": "Thị Xã Đông Triều",
+        "CityId": 265
+      },
+      {
+        "Id": 559,
+        "Name": "Huyện Vân Đồn",
+        "CityId": 265
+      },
+      {
+        "Id": 556,
+        "Name": "Huyện Hải Hà",
+        "CityId": 265
+      },
+      {
+        "Id": 553,
+        "Name": "Huyện Cô Tô",
+        "CityId": 265
+      },
+      {
+        "Id": 551,
+        "Name": "Huyện Ba Chẽ",
+        "CityId": 265
+      },
+      {
+        "Id": 557,
+        "Name": "Huyện Hoành Bồ",
+        "CityId": 265
+      },
+      {
+        "Id": 554,
+        "Name": "Huyện Đầm Hà",
+        "CityId": 265
+      },
+      {
+        "Id": 552,
+        "Name": "Huyện Bình Liêu",
+        "CityId": 265
+      },
+      {
+        "Id": 558,
+        "Name": "Huyện Tiên Yên",
+        "CityId": 265
+      }
+    ]
+  },
+  {
+    "Id": 273,
+    "CountryId": 86,
+    "Name": "Huế",
+    "UrlRewriteName": "hue",
+    "Selected": false,
+    "RestaurantCount": 10370,
+    "ReviewCount": 22076,
+    "DisplayName": "Huế",
+    "DisplayNameEn": "Hue City",
+    "RegionId": 1,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/hue",
+    "Districts": [
+      {
+        "Id": 301,
+        "Name": "Tp. Huế",
+        "CityId": 273
+      },
+      {
+        "Id": 302,
+        "Name": "Thị Xã Hương Thủy",
+        "CityId": 273
+      },
+      {
+        "Id": 304,
+        "Name": "Thị Xã Hương Trà",
+        "CityId": 273
+      },
+      {
+        "Id": 303,
+        "Name": "Huyện A Lưới",
+        "CityId": 273
+      },
+      {
+        "Id": 305,
+        "Name": "Huyện Nam Đông",
+        "CityId": 273
+      },
+      {
+        "Id": 306,
+        "Name": "Huyện Phong Điền",
+        "CityId": 273
+      },
+      {
+        "Id": 307,
+        "Name": "Huyện Phú Lộc",
+        "CityId": 273
+      },
+      {
+        "Id": 308,
+        "Name": "Huyện Phú Vang",
+        "CityId": 273
+      },
+      {
+        "Id": 309,
+        "Name": "Huyện Quảng Điền",
+        "CityId": 273
+      }
+    ]
+  },
+  {
+    "Id": 263,
+    "CountryId": 86,
+    "Name": "Quảng Nam",
+    "UrlRewriteName": "quang-nam",
+    "Selected": false,
+    "RestaurantCount": 5758,
+    "ReviewCount": 5628,
+    "DisplayName": "Quảng Nam",
+    "DisplayNameEn": "Quang Nam",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/quang-nam",
+    "Districts": [
+      {
+        "Id": 578,
+        "Name": "Huyện Thăng Bình",
+        "CityId": 263
+      },
+      {
+        "Id": 579,
+        "Name": "Huyện Bắc Trà My",
+        "CityId": 263
+      },
+      {
+        "Id": 580,
+        "Name": "Huyện Nam Trà My",
+        "CityId": 263
+      },
+      {
+        "Id": 581,
+        "Name": "Huyện Núi Thành",
+        "CityId": 263
+      },
+      {
+        "Id": 582,
+        "Name": "Huyện Phước Sơn",
+        "CityId": 263
+      },
+      {
+        "Id": 583,
+        "Name": "Huyện Tiên Phước",
+        "CityId": 263
+      },
+      {
+        "Id": 584,
+        "Name": "Huyện Hiệp Đức",
+        "CityId": 263
+      },
+      {
+        "Id": 585,
+        "Name": "Huyện Nông Sơn",
+        "CityId": 263
+      },
+      {
+        "Id": 586,
+        "Name": "Huyện Đông Giang",
+        "CityId": 263
+      },
+      {
+        "Id": 587,
+        "Name": "Huyện Nam Giang",
+        "CityId": 263
+      },
+      {
+        "Id": 588,
+        "Name": "Huyện Đại Lộc",
+        "CityId": 263
+      },
+      {
+        "Id": 589,
+        "Name": "Huyện Phú Ninh",
+        "CityId": 263
+      },
+      {
+        "Id": 590,
+        "Name": "Huyện Tây Giang",
+        "CityId": 263
+      },
+      {
+        "Id": 591,
+        "Name": "Huyện Duy Xuyên",
+        "CityId": 263
+      },
+      {
+        "Id": 592,
+        "Name": "Huyện Quế Sơn",
+        "CityId": 263
+      },
+      {
+        "Id": 575,
+        "Name": "Thành Phố Tam Kỳ",
+        "CityId": 263
+      },
+      {
+        "Id": 576,
+        "Name": "Thành Phố Hội An",
+        "CityId": 263
+      },
+      {
+        "Id": 577,
+        "Name": "Thị Xã Điện Bàn",
+        "CityId": 263
+      }
+    ]
+  },
+  {
+    "Id": 253,
+    "CountryId": 86,
+    "Name": "Lào Cai",
+    "UrlRewriteName": "lao-cai",
+    "Selected": false,
+    "RestaurantCount": 1174,
+    "ReviewCount": 2403,
+    "DisplayName": "Lào Cai",
+    "DisplayNameEn": "Lao Cai",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/lao-cai",
+    "Districts": [
+      {
+        "Id": 628,
+        "Name": "Tp. Lào Cai",
+        "CityId": 253
+      },
+      {
+        "Id": 632,
+        "Name": "Huyện Bắc Hà",
+        "CityId": 253
+      },
+      {
+        "Id": 629,
+        "Name": "Huyện Bảo Thắng",
+        "CityId": 253
+      },
+      {
+        "Id": 630,
+        "Name": "Huyện Bảo Yên",
+        "CityId": 253
+      },
+      {
+        "Id": 631,
+        "Name": "Huyện Bát Xát",
+        "CityId": 253
+      },
+      {
+        "Id": 633,
+        "Name": "Huyện Mường Khương",
+        "CityId": 253
+      },
+      {
+        "Id": 634,
+        "Name": "Huyện Sa Pa",
+        "CityId": 253
+      },
+      {
+        "Id": 635,
+        "Name": "Huyện Si Ma Cai",
+        "CityId": 253
+      },
+      {
+        "Id": 636,
+        "Name": "Huyện Văn Bàn",
+        "CityId": 253
+      }
+    ]
+  },
+  {
+    "Id": 257,
+    "CountryId": 86,
+    "Name": "Nghệ An",
+    "UrlRewriteName": "nghe-an",
+    "Selected": false,
+    "RestaurantCount": 5199,
+    "ReviewCount": 5119,
+    "DisplayName": "Nghệ An",
+    "DisplayNameEn": "Nghe An",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/nghe-an",
+    "Districts": [
+      {
+        "Id": 178,
+        "Name": "Thành Phố Vinh",
+        "CityId": 257
+      },
+      {
+        "Id": 998,
+        "Name": "Thị Xã Hoàng Mai",
+        "CityId": 257
+      },
+      {
+        "Id": 179,
+        "Name": "Thị Xã Cửa Lò",
+        "CityId": 257
+      },
+      {
+        "Id": 180,
+        "Name": "Thị Xã Thái Hòa",
+        "CityId": 257
+      },
+      {
+        "Id": 181,
+        "Name": "Huyện Anh Sơn",
+        "CityId": 257
+      },
+      {
+        "Id": 182,
+        "Name": "Huyện Con Cuông",
+        "CityId": 257
+      },
+      {
+        "Id": 184,
+        "Name": "Huyện Đô Lương",
+        "CityId": 257
+      },
+      {
+        "Id": 192,
+        "Name": "Huyện Quỳ Hợp",
+        "CityId": 257
+      },
+      {
+        "Id": 195,
+        "Name": "Huyện Thanh Chương",
+        "CityId": 257
+      },
+      {
+        "Id": 185,
+        "Name": "Huyện Hưng Nguyên",
+        "CityId": 257
+      },
+      {
+        "Id": 187,
+        "Name": "Huyện Kỳ Sơn",
+        "CityId": 257
+      },
+      {
+        "Id": 191,
+        "Name": "Huyện Quế Phong",
+        "CityId": 257
+      },
+      {
+        "Id": 183,
+        "Name": "Huyện Diễn Châu",
+        "CityId": 257
+      },
+      {
+        "Id": 193,
+        "Name": "Huyện Quỳnh Lưu",
+        "CityId": 257
+      },
+      {
+        "Id": 186,
+        "Name": "Huyện Quỳ Châu",
+        "CityId": 257
+      },
+      {
+        "Id": 188,
+        "Name": "Huyện Nam Đàn",
+        "CityId": 257
+      },
+      {
+        "Id": 194,
+        "Name": "Huyện Tân Kỳ",
+        "CityId": 257
+      },
+      {
+        "Id": 197,
+        "Name": "Huyện Yên Thành",
+        "CityId": 257
+      },
+      {
+        "Id": 189,
+        "Name": "Huyện Nghi Lộc",
+        "CityId": 257
+      },
+      {
+        "Id": 190,
+        "Name": "Huyện Nghĩa Đàn",
+        "CityId": 257
+      },
+      {
+        "Id": 196,
+        "Name": "Huyện Tương Dương",
+        "CityId": 257
+      }
+    ]
+  },
+  {
+    "Id": 230,
+    "CountryId": 86,
+    "Name": "Bình Dương",
+    "UrlRewriteName": "binh-duong",
+    "Selected": false,
+    "RestaurantCount": 16132,
+    "ReviewCount": 8749,
+    "DisplayName": "Bình Dương",
+    "DisplayNameEn": "Binh Duong",
+    "RegionId": 1,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/binh-duong",
+    "Districts": [
+      {
+        "Id": 122,
+        "Name": "Thành Phố Thủ Dầu Một",
+        "CityId": 230
+      },
+      {
+        "Id": 123,
+        "Name": "Thị Xã Bến Cát",
+        "CityId": 230
+      },
+      {
+        "Id": 124,
+        "Name": "Huyện Dầu Tiếng",
+        "CityId": 230
+      },
+      {
+        "Id": 125,
+        "Name": "Thị Xã Tân Uyên",
+        "CityId": 230
+      },
+      {
+        "Id": 126,
+        "Name": "Huyện Phú Giáo",
+        "CityId": 230
+      },
+      {
+        "Id": 127,
+        "Name": "Thị Xã Thuận An",
+        "CityId": 230
+      },
+      {
+        "Id": 128,
+        "Name": "Thị Xã Dĩ An",
+        "CityId": 230
+      },
+      {
+        "Id": 1262,
+        "Name": "Huyện Bắc Tân Uyên",
+        "CityId": 230
+      },
+      {
+        "Id": 824,
+        "Name": "Huyện Bàu Bàng",
+        "CityId": 230
+      }
+    ]
+  },
+  {
+    "Id": 255,
+    "CountryId": 86,
+    "Name": "Long An",
+    "UrlRewriteName": "long-an",
+    "Selected": false,
+    "RestaurantCount": 2523,
+    "ReviewCount": 962,
+    "DisplayName": "Long An",
+    "DisplayNameEn": "Long An",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/long-an",
+    "Districts": [
+      {
+        "Id": 258,
+        "Name": "Huyện Bến Lức",
+        "CityId": 255
+      },
+      {
+        "Id": 259,
+        "Name": "Huyện Cần Đước",
+        "CityId": 255
+      },
+      {
+        "Id": 260,
+        "Name": "Huyện Cần Giuộc",
+        "CityId": 255
+      },
+      {
+        "Id": 261,
+        "Name": "Huyện Châu Thành",
+        "CityId": 255
+      },
+      {
+        "Id": 262,
+        "Name": "Huyện Đức Hòa",
+        "CityId": 255
+      },
+      {
+        "Id": 263,
+        "Name": "Huyện Đức Huệ",
+        "CityId": 255
+      },
+      {
+        "Id": 264,
+        "Name": "Huyện Mộc Hóa",
+        "CityId": 255
+      },
+      {
+        "Id": 265,
+        "Name": "Huyện Tân Hưng",
+        "CityId": 255
+      },
+      {
+        "Id": 266,
+        "Name": "Huyện Tân Thạnh",
+        "CityId": 255
+      },
+      {
+        "Id": 267,
+        "Name": "Huyện Tân Trụ",
+        "CityId": 255
+      },
+      {
+        "Id": 268,
+        "Name": "Huyện Thạnh Hóa",
+        "CityId": 255
+      },
+      {
+        "Id": 269,
+        "Name": "Huyện Thủ Thừa",
+        "CityId": 255
+      },
+      {
+        "Id": 270,
+        "Name": "Huyện Vĩnh Hưng",
+        "CityId": 255
+      },
+      {
+        "Id": 703,
+        "Name": "Thành Phố Tân An",
+        "CityId": 255
+      },
+      {
+        "Id": 1266,
+        "Name": "Thị Xã Kiến Tường",
+        "CityId": 255
+      }
+    ]
+  },
+  {
+    "Id": 238,
+    "CountryId": 86,
+    "Name": "Điện Biên",
+    "UrlRewriteName": "dien-bien",
+    "Selected": false,
+    "RestaurantCount": 11937,
+    "ReviewCount": 1417,
+    "DisplayName": "Điện Biên",
+    "DisplayNameEn": "Dien Bien",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/dien-bien",
+    "Districts": [
+      {
+        "Id": 348,
+        "Name": "Thị Xã Mường Lay",
+        "CityId": 238
+      },
+      {
+        "Id": 349,
+        "Name": "Huyện Điện Biên",
+        "CityId": 238
+      },
+      {
+        "Id": 347,
+        "Name": "Tp. Điện Biên Phủ",
+        "CityId": 238
+      },
+      {
+        "Id": 350,
+        "Name": "Huyện Điện Biên Đông",
+        "CityId": 238
+      },
+      {
+        "Id": 351,
+        "Name": "Huyện Mường Áng",
+        "CityId": 238
+      },
+      {
+        "Id": 352,
+        "Name": "Huyện Mường Chà",
+        "CityId": 238
+      },
+      {
+        "Id": 353,
+        "Name": "Huyện Mường Nhé",
+        "CityId": 238
+      },
+      {
+        "Id": 1263,
+        "Name": "Huyện Nậm Pồ",
+        "CityId": 238
+      },
+      {
+        "Id": 354,
+        "Name": "Huyện Tủa Chùa",
+        "CityId": 238
+      },
+      {
+        "Id": 355,
+        "Name": "Huyện Tuần Giáo",
+        "CityId": 238
+      }
+    ]
+  },
+  {
+    "Id": 231,
+    "CountryId": 86,
+    "Name": "Bình Định",
+    "UrlRewriteName": "binh-dinh",
+    "Selected": false,
+    "RestaurantCount": 7036,
+    "ReviewCount": 6345,
+    "DisplayName": "Bình Định",
+    "DisplayNameEn": "Binh Dinh",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/binh-dinh",
+    "Districts": [
+      {
+        "Id": 168,
+        "Name": "Huyện An Lão",
+        "CityId": 231
+      },
+      {
+        "Id": 169,
+        "Name": "Huyện An Nhơn",
+        "CityId": 231
+      },
+      {
+        "Id": 170,
+        "Name": "Huyện Hoài Ân",
+        "CityId": 231
+      },
+      {
+        "Id": 171,
+        "Name": "Huyện Hoài Nhơn",
+        "CityId": 231
+      },
+      {
+        "Id": 172,
+        "Name": "Huyện Phù Cát",
+        "CityId": 231
+      },
+      {
+        "Id": 173,
+        "Name": "Huyện Phù Mỹ",
+        "CityId": 231
+      },
+      {
+        "Id": 175,
+        "Name": "Huyên Tây Sơn",
+        "CityId": 231
+      },
+      {
+        "Id": 174,
+        "Name": "Huyện Tuy Phước",
+        "CityId": 231
+      },
+      {
+        "Id": 176,
+        "Name": "Huyện Vân Canh",
+        "CityId": 231
+      },
+      {
+        "Id": 177,
+        "Name": "Huyện Vĩnh Thạnh",
+        "CityId": 231
+      },
+      {
+        "Id": 167,
+        "Name": "Tp. Qui Nhơn",
+        "CityId": 231
+      }
+    ]
+  },
+  {
+    "Id": 236,
+    "CountryId": 86,
+    "Name": "Đắk Lắk",
+    "UrlRewriteName": "dak-lak",
+    "Selected": false,
+    "RestaurantCount": 3471,
+    "ReviewCount": 3091,
+    "DisplayName": "Đắk Lắk",
+    "DisplayNameEn": "Dak Lak",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/dak-lak",
+    "Districts": [
+      {
+        "Id": 79,
+        "Name": "Thành Phố Buôn Ma Thuột",
+        "CityId": 236
+      },
+      {
+        "Id": 80,
+        "Name": "Thị Xã Buôn Hồ",
+        "CityId": 236
+      },
+      {
+        "Id": 81,
+        "Name": "Huyện Buôn Đôn",
+        "CityId": 236
+      },
+      {
+        "Id": 82,
+        "Name": "Huyện Cư Kuin",
+        "CityId": 236
+      },
+      {
+        "Id": 83,
+        "Name": "Huyện Cư M'gar",
+        "CityId": 236
+      },
+      {
+        "Id": 84,
+        "Name": "Huyện Ea H'leo",
+        "CityId": 236
+      },
+      {
+        "Id": 85,
+        "Name": "Huyện Ea Kar",
+        "CityId": 236
+      },
+      {
+        "Id": 86,
+        "Name": "Huyện Ea Súp",
+        "CityId": 236
+      },
+      {
+        "Id": 87,
+        "Name": "Huyện Krông Bông",
+        "CityId": 236
+      },
+      {
+        "Id": 88,
+        "Name": "Huyện Krông Búk",
+        "CityId": 236
+      },
+      {
+        "Id": 89,
+        "Name": "Huyện Krông Pắk",
+        "CityId": 236
+      },
+      {
+        "Id": 90,
+        "Name": "Huyện Lắk",
+        "CityId": 236
+      },
+      {
+        "Id": 91,
+        "Name": "Huyện M'Đrắk ",
+        "CityId": 236
+      },
+      {
+        "Id": 92,
+        "Name": "Huyện Krông A Na",
+        "CityId": 236
+      },
+      {
+        "Id": 93,
+        "Name": "Huyện Krông Năng",
+        "CityId": 236
+      }
+    ]
+  },
+  {
+    "Id": 272,
+    "CountryId": 86,
+    "Name": "Thanh Hoá",
+    "UrlRewriteName": "thanh-hoa",
+    "Selected": false,
+    "RestaurantCount": 3275,
+    "ReviewCount": 2588,
+    "DisplayName": "Thanh Hoá",
+    "DisplayNameEn": "Thanh Hoa",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/thanh-hoa",
+    "Districts": [
+      {
+        "Id": 429,
+        "Name": "Thành Phố Thanh Hóa",
+        "CityId": 272
+      },
+      {
+        "Id": 431,
+        "Name": "Thị Xã Sầm Sơn",
+        "CityId": 272
+      },
+      {
+        "Id": 430,
+        "Name": "Thị Xã Bỉm Sơn",
+        "CityId": 272
+      },
+      {
+        "Id": 432,
+        "Name": "Huyện Bá Thước",
+        "CityId": 272
+      },
+      {
+        "Id": 433,
+        "Name": "Huyện Cẩm Thủy",
+        "CityId": 272
+      },
+      {
+        "Id": 435,
+        "Name": "Huyện Hà Trung",
+        "CityId": 272
+      },
+      {
+        "Id": 441,
+        "Name": "Huyện Ngọc Lặc",
+        "CityId": 272
+      },
+      {
+        "Id": 450,
+        "Name": "Huyện Thọ Xuân",
+        "CityId": 272
+      },
+      {
+        "Id": 454,
+        "Name": "Huyện Vĩnh Lộc",
+        "CityId": 272
+      },
+      {
+        "Id": 436,
+        "Name": "Huyện Hậu Lộc",
+        "CityId": 272
+      },
+      {
+        "Id": 437,
+        "Name": "Huyện Hoằng Hóa",
+        "CityId": 272
+      },
+      {
+        "Id": 440,
+        "Name": "Huyện Nga Sơn",
+        "CityId": 272
+      },
+      {
+        "Id": 443,
+        "Name": "Huyện Như Xuân",
+        "CityId": 272
+      },
+      {
+        "Id": 446,
+        "Name": "Huyện Quan Sơn",
+        "CityId": 272
+      },
+      {
+        "Id": 449,
+        "Name": "Huyện Thiệu Hóa",
+        "CityId": 272
+      },
+      {
+        "Id": 434,
+        "Name": "Huyện Đông Sơn",
+        "CityId": 272
+      },
+      {
+        "Id": 439,
+        "Name": "Huyện Mường Lát",
+        "CityId": 272
+      },
+      {
+        "Id": 444,
+        "Name": "Huyện Nông Cống",
+        "CityId": 272
+      },
+      {
+        "Id": 451,
+        "Name": "Huyện Thường Xuân",
+        "CityId": 272
+      },
+      {
+        "Id": 438,
+        "Name": "Huyện Lang Chánh",
+        "CityId": 272
+      },
+      {
+        "Id": 442,
+        "Name": "Huyện Như Thanh",
+        "CityId": 272
+      },
+      {
+        "Id": 445,
+        "Name": "Huyện Quan Hóa",
+        "CityId": 272
+      },
+      {
+        "Id": 448,
+        "Name": "Huyện Thạch Thành",
+        "CityId": 272
+      },
+      {
+        "Id": 453,
+        "Name": "Huyện Triệu Sơn",
+        "CityId": 272
+      },
+      {
+        "Id": 455,
+        "Name": "Huyện Yên Định",
+        "CityId": 272
+      },
+      {
+        "Id": 447,
+        "Name": "Huyện Quảng Xương",
+        "CityId": 272
+      },
+      {
+        "Id": 452,
+        "Name": "Huyện Tĩnh Gia",
+        "CityId": 272
+      }
+    ]
+  },
+  {
+    "Id": 228,
+    "CountryId": 86,
+    "Name": "Bắc Ninh",
+    "UrlRewriteName": "bac-ninh",
+    "Selected": false,
+    "RestaurantCount": 3017,
+    "ReviewCount": 1267,
+    "DisplayName": "Bắc Ninh",
+    "DisplayNameEn": "Bac Ninh",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/bac-ninh",
+    "Districts": [
+      {
+        "Id": 216,
+        "Name": "Thành Phố Bắc Ninh",
+        "CityId": 228
+      },
+      {
+        "Id": 217,
+        "Name": "Thị Xã Từ Sơn",
+        "CityId": 228
+      },
+      {
+        "Id": 218,
+        "Name": "Huyện Gia Bình",
+        "CityId": 228
+      },
+      {
+        "Id": 219,
+        "Name": "Huyện Lương Tài",
+        "CityId": 228
+      },
+      {
+        "Id": 220,
+        "Name": "Huyện Quế Võ",
+        "CityId": 228
+      },
+      {
+        "Id": 221,
+        "Name": "Huyện Thuận Thành",
+        "CityId": 228
+      },
+      {
+        "Id": 222,
+        "Name": "Huyện Tiên Du",
+        "CityId": 228
+      },
+      {
+        "Id": 223,
+        "Name": "Huyện Yên Phong",
+        "CityId": 228
+      }
+    ]
+  },
+  {
+    "Id": 224,
+    "CountryId": 86,
+    "Name": "An Giang",
+    "UrlRewriteName": "an-giang",
+    "Selected": false,
+    "RestaurantCount": 2995,
+    "ReviewCount": 4403,
+    "DisplayName": "An Giang",
+    "DisplayNameEn": "An Giang",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/an-giang",
+    "Districts": [
+      {
+        "Id": 68,
+        "Name": "Thành Phố Long Xuyên",
+        "CityId": 224
+      },
+      {
+        "Id": 69,
+        "Name": "Thành Phố Châu Đốc",
+        "CityId": 224
+      },
+      {
+        "Id": 70,
+        "Name": "Thị Xã Tân Châu",
+        "CityId": 224
+      },
+      {
+        "Id": 71,
+        "Name": "Huyện An Phú",
+        "CityId": 224
+      },
+      {
+        "Id": 72,
+        "Name": "Huyện Châu Phú",
+        "CityId": 224
+      },
+      {
+        "Id": 73,
+        "Name": "Huyện Châu Thành",
+        "CityId": 224
+      },
+      {
+        "Id": 74,
+        "Name": "Huyện Chợ Mới",
+        "CityId": 224
+      },
+      {
+        "Id": 75,
+        "Name": "Huyện Phú Tân",
+        "CityId": 224
+      },
+      {
+        "Id": 76,
+        "Name": "Huyện Thoại Sơn",
+        "CityId": 224
+      },
+      {
+        "Id": 77,
+        "Name": "Huyện Tịnh Biên",
+        "CityId": 224
+      },
+      {
+        "Id": 78,
+        "Name": "Huyện Tri Tôn",
+        "CityId": 224
+      }
+    ]
+  },
+  {
+    "Id": 261,
+    "CountryId": 86,
+    "Name": "Phú Yên",
+    "UrlRewriteName": "phu-yen",
+    "Selected": false,
+    "RestaurantCount": 2937,
+    "ReviewCount": 3290,
+    "DisplayName": "Phú Yên",
+    "DisplayNameEn": "Phu Yen",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/phu-yen",
+    "Districts": [
+      {
+        "Id": 599,
+        "Name": "Thành Phố Tuy Hòa",
+        "CityId": 261
+      },
+      {
+        "Id": 600,
+        "Name": "Thị Xã Sông Cầu",
+        "CityId": 261
+      },
+      {
+        "Id": 601,
+        "Name": "Huyện Đông Hòa",
+        "CityId": 261
+      },
+      {
+        "Id": 602,
+        "Name": "Huyện Đồng Xuân",
+        "CityId": 261
+      },
+      {
+        "Id": 603,
+        "Name": "Huyện Phú Hòa",
+        "CityId": 261
+      },
+      {
+        "Id": 604,
+        "Name": "Huyện Sơn Hòa",
+        "CityId": 261
+      },
+      {
+        "Id": 605,
+        "Name": "Huyện Sông Hinh",
+        "CityId": 261
+      },
+      {
+        "Id": 606,
+        "Name": "Huyện Tây Hòa",
+        "CityId": 261
+      },
+      {
+        "Id": 607,
+        "Name": "Huyện Tuy An",
+        "CityId": 261
+      }
+    ]
+  },
+  {
+    "Id": 271,
+    "CountryId": 86,
+    "Name": "Thái Nguyên",
+    "UrlRewriteName": "thai-nguyen",
+    "Selected": false,
+    "RestaurantCount": 2777,
+    "ReviewCount": 548,
+    "DisplayName": "Thái Nguyên",
+    "DisplayNameEn": "Thai Nguyen",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/thai-nguyen",
+    "Districts": [
+      {
+        "Id": 482,
+        "Name": "Thành Phố Thái Nguyên",
+        "CityId": 271
+      },
+      {
+        "Id": 483,
+        "Name": "Thành Phố Sông Công",
+        "CityId": 271
+      },
+      {
+        "Id": 484,
+        "Name": "Thị Xã Phổ Yên",
+        "CityId": 271
+      },
+      {
+        "Id": 485,
+        "Name": "Huyện Phú Bình",
+        "CityId": 271
+      },
+      {
+        "Id": 486,
+        "Name": "Huyện Đồng Hỷ",
+        "CityId": 271
+      },
+      {
+        "Id": 487,
+        "Name": "Huyện Võ Nhai",
+        "CityId": 271
+      },
+      {
+        "Id": 488,
+        "Name": "Huyện Định Hóa",
+        "CityId": 271
+      },
+      {
+        "Id": 489,
+        "Name": "Huyện Đại Từ",
+        "CityId": 271
+      },
+      {
+        "Id": 490,
+        "Name": "Huyện Phú Lương",
+        "CityId": 271
+      }
+    ]
+  },
+  {
+    "Id": 249,
+    "CountryId": 86,
+    "Name": "Kiên Giang",
+    "UrlRewriteName": "kien-giang",
+    "Selected": false,
+    "RestaurantCount": 2667,
+    "ReviewCount": 1647,
+    "DisplayName": "Kiên Giang",
+    "DisplayNameEn": "Kien Giang",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/kien-giang",
+    "Districts": [
+      {
+        "Id": 94,
+        "Name": "Tp. Rạch Giá",
+        "CityId": 249
+      },
+      {
+        "Id": 95,
+        "Name": "Thị Xã Hà Tiên",
+        "CityId": 249
+      },
+      {
+        "Id": 108,
+        "Name": "Huyên Giang Thành",
+        "CityId": 249
+      },
+      {
+        "Id": 99,
+        "Name": "Huyện Giồng Riềng",
+        "CityId": 249
+      },
+      {
+        "Id": 100,
+        "Name": "Huyện Gò Quao",
+        "CityId": 249
+      },
+      {
+        "Id": 101,
+        "Name": "Huyện Hòn Đất",
+        "CityId": 249
+      },
+      {
+        "Id": 102,
+        "Name": "Huyện Kiên Hải",
+        "CityId": 249
+      },
+      {
+        "Id": 103,
+        "Name": "Huyện Kiên Lương",
+        "CityId": 249
+      },
+      {
+        "Id": 104,
+        "Name": "Huyện Phú Quốc",
+        "CityId": 249
+      },
+      {
+        "Id": 105,
+        "Name": "Huyện Tân Hiệp",
+        "CityId": 249
+      },
+      {
+        "Id": 107,
+        "Name": "Huyện U Minh Thượng",
+        "CityId": 249
+      },
+      {
+        "Id": 106,
+        "Name": "Huyện Vĩnh Thuận",
+        "CityId": 249
+      },
+      {
+        "Id": 96,
+        "Name": "Huyện An Biên",
+        "CityId": 249
+      },
+      {
+        "Id": 97,
+        "Name": "Huyện An Minh",
+        "CityId": 249
+      },
+      {
+        "Id": 98,
+        "Name": "Huyện Châu Thành",
+        "CityId": 249
+      },
+      {
+        "Id": 967,
+        "Name": "Nam Du",
+        "CityId": 249
+      }
+    ]
+  },
+  {
+    "Id": 264,
+    "CountryId": 86,
+    "Name": "Quảng Ngãi",
+    "UrlRewriteName": "quang-ngai",
+    "Selected": false,
+    "RestaurantCount": 2339,
+    "ReviewCount": 1192,
+    "DisplayName": "Quảng Ngãi",
+    "DisplayNameEn": "Quang Ngai",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/quang-ngai",
+    "Districts": [
+      {
+        "Id": 561,
+        "Name": "Tp. Quảng Ngãi",
+        "CityId": 264
+      },
+      {
+        "Id": 562,
+        "Name": "Huyện Ba Tơ",
+        "CityId": 264
+      },
+      {
+        "Id": 563,
+        "Name": "Huyện Bình Sơn",
+        "CityId": 264
+      },
+      {
+        "Id": 564,
+        "Name": "Huyện Đức Phổ",
+        "CityId": 264
+      },
+      {
+        "Id": 574,
+        "Name": "Huyện Lý Sơn",
+        "CityId": 264
+      },
+      {
+        "Id": 565,
+        "Name": "Huyện Minh Long",
+        "CityId": 264
+      },
+      {
+        "Id": 566,
+        "Name": "Huyện Mộ Đức",
+        "CityId": 264
+      },
+      {
+        "Id": 567,
+        "Name": "Huyện Nghĩa Hành",
+        "CityId": 264
+      },
+      {
+        "Id": 568,
+        "Name": "Huyện Sơn Hà",
+        "CityId": 264
+      },
+      {
+        "Id": 569,
+        "Name": "Huyện Sơn Tây",
+        "CityId": 264
+      },
+      {
+        "Id": 570,
+        "Name": "Huyện Sơn Tịnh",
+        "CityId": 264
+      },
+      {
+        "Id": 571,
+        "Name": "Huyện Tây Trà",
+        "CityId": 264
+      },
+      {
+        "Id": 572,
+        "Name": "Huyện Trà Bồng",
+        "CityId": 264
+      },
+      {
+        "Id": 573,
+        "Name": "Huyện Tư Nghĩa",
+        "CityId": 264
+      }
+    ]
+  },
+  {
+    "Id": 269,
+    "CountryId": 86,
+    "Name": "Tây Ninh",
+    "UrlRewriteName": "tay-ninh",
+    "Selected": false,
+    "RestaurantCount": 2308,
+    "ReviewCount": 1160,
+    "DisplayName": "Tây Ninh",
+    "DisplayNameEn": "Tay Ninh",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/tay-ninh",
+    "Districts": [
+      {
+        "Id": 704,
+        "Name": "Tp. Tây Ninh",
+        "CityId": 269
+      },
+      {
+        "Id": 286,
+        "Name": "Huyện Bến Cầu",
+        "CityId": 269
+      },
+      {
+        "Id": 284,
+        "Name": "Huyện Châu Thành",
+        "CityId": 269
+      },
+      {
+        "Id": 283,
+        "Name": "Huyện Dương Minh Châu",
+        "CityId": 269
+      },
+      {
+        "Id": 287,
+        "Name": "Huyện Gò Dầu",
+        "CityId": 269
+      },
+      {
+        "Id": 285,
+        "Name": "Huyện Hòa Thành",
+        "CityId": 269
+      },
+      {
+        "Id": 281,
+        "Name": "Huyện Tân Biên",
+        "CityId": 269
+      },
+      {
+        "Id": 282,
+        "Name": "Huyện Tân Châu",
+        "CityId": 269
+      },
+      {
+        "Id": 288,
+        "Name": "Huyện Trảng Bàng",
+        "CityId": 269
+      }
+    ]
+  },
+  {
+    "Id": 240,
+    "CountryId": 86,
+    "Name": "Gia Lai",
+    "UrlRewriteName": "gia-lai",
+    "Selected": false,
+    "RestaurantCount": 2211,
+    "ReviewCount": 1563,
+    "DisplayName": "Gia Lai",
+    "DisplayNameEn": "Gia Lai",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/gia-lai",
+    "Districts": [
+      {
+        "Id": 322,
+        "Name": "Thành Phố Pleiku",
+        "CityId": 240
+      },
+      {
+        "Id": 323,
+        "Name": "Thị Xã An Khê",
+        "CityId": 240
+      },
+      {
+        "Id": 324,
+        "Name": "Thị Xã Ayun Pa",
+        "CityId": 240
+      },
+      {
+        "Id": 325,
+        "Name": "Huyện Chư Păh",
+        "CityId": 240
+      },
+      {
+        "Id": 326,
+        "Name": "Huyện Chư Prông",
+        "CityId": 240
+      },
+      {
+        "Id": 327,
+        "Name": "Huyện Chư Sê",
+        "CityId": 240
+      },
+      {
+        "Id": 328,
+        "Name": "Huyện Đăk Đoa",
+        "CityId": 240
+      },
+      {
+        "Id": 329,
+        "Name": "Huyện Đăk Pơ",
+        "CityId": 240
+      },
+      {
+        "Id": 330,
+        "Name": "Huyện Đức Cơ",
+        "CityId": 240
+      },
+      {
+        "Id": 331,
+        "Name": "Huyện Ia Grai",
+        "CityId": 240
+      },
+      {
+        "Id": 332,
+        "Name": "Huyện Ia Pa",
+        "CityId": 240
+      },
+      {
+        "Id": 333,
+        "Name": "Huyện K'Bang",
+        "CityId": 240
+      },
+      {
+        "Id": 334,
+        "Name": "Huyện Kông Chro",
+        "CityId": 240
+      },
+      {
+        "Id": 335,
+        "Name": "Huyện Krông Pa",
+        "CityId": 240
+      },
+      {
+        "Id": 336,
+        "Name": "Huyện Mang Yang",
+        "CityId": 240
+      },
+      {
+        "Id": 337,
+        "Name": "Huyện Phú Thiện",
+        "CityId": 240
+      },
+      {
+        "Id": 338,
+        "Name": "Huyện Chư Pưh",
+        "CityId": 240
+      }
+    ]
+  },
+  {
+    "Id": 244,
+    "CountryId": 86,
+    "Name": "Hải Dương",
+    "UrlRewriteName": "hai-duong",
+    "Selected": false,
+    "RestaurantCount": 1987,
+    "ReviewCount": 1202,
+    "DisplayName": "Hải Dương",
+    "DisplayNameEn": "Hai Duong",
+    "RegionId": 1,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/hai-duong",
+    "Districts": [
+      {
+        "Id": 310,
+        "Name": "Thành Phố Hải Dương",
+        "CityId": 244
+      },
+      {
+        "Id": 311,
+        "Name": "Thị Xã Chí Linh",
+        "CityId": 244
+      },
+      {
+        "Id": 317,
+        "Name": "Huyện Nam Sách",
+        "CityId": 244
+      },
+      {
+        "Id": 316,
+        "Name": "Huyện Kinh Môn",
+        "CityId": 244
+      },
+      {
+        "Id": 320,
+        "Name": "Huyện Thanh Miện",
+        "CityId": 244
+      },
+      {
+        "Id": 318,
+        "Name": "Huyện Ninh Giang",
+        "CityId": 244
+      },
+      {
+        "Id": 321,
+        "Name": "Huyện Tứ Kỳ",
+        "CityId": 244
+      },
+      {
+        "Id": 314,
+        "Name": "Huyện Gia Lộc",
+        "CityId": 244
+      },
+      {
+        "Id": 312,
+        "Name": "Huyện Bình Giang",
+        "CityId": 244
+      },
+      {
+        "Id": 313,
+        "Name": "Huyện Cẩm Giàng",
+        "CityId": 244
+      },
+      {
+        "Id": 315,
+        "Name": "Huyện Kim Thành",
+        "CityId": 244
+      },
+      {
+        "Id": 319,
+        "Name": "Huyện Thanh Hà",
+        "CityId": 244
+      }
+    ]
+  },
+  {
+    "Id": 277,
+    "CountryId": 86,
+    "Name": "Vĩnh Long",
+    "UrlRewriteName": "vinh-long",
+    "Selected": false,
+    "RestaurantCount": 1781,
+    "ReviewCount": 1568,
+    "DisplayName": "Vĩnh Long",
+    "DisplayNameEn": "Vinh Long",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/vinh-long",
+    "Districts": [
+      {
+        "Id": 465,
+        "Name": "Thành Phố Vĩnh Long",
+        "CityId": 277
+      },
+      {
+        "Id": 466,
+        "Name": "Thị Xã Bình Minh",
+        "CityId": 277
+      },
+      {
+        "Id": 467,
+        "Name": "Huyện Bình Tân",
+        "CityId": 277
+      },
+      {
+        "Id": 468,
+        "Name": "Huyện Long Hồ",
+        "CityId": 277
+      },
+      {
+        "Id": 469,
+        "Name": "Huyện Mang Thít",
+        "CityId": 277
+      },
+      {
+        "Id": 470,
+        "Name": "Huyện Tam Bình",
+        "CityId": 277
+      },
+      {
+        "Id": 471,
+        "Name": "Huyện Trà Ôn",
+        "CityId": 277
+      },
+      {
+        "Id": 472,
+        "Name": "Huyện Vũng Liêm",
+        "CityId": 277
+      }
+    ]
+  },
+  {
+    "Id": 239,
+    "CountryId": 86,
+    "Name": "Đồng Tháp",
+    "UrlRewriteName": "dong-thap",
+    "Selected": false,
+    "RestaurantCount": 1743,
+    "ReviewCount": 1730,
+    "DisplayName": "Đồng Tháp",
+    "DisplayNameEn": "Dong Thap",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/dong-thap",
+    "Districts": [
+      {
+        "Id": 289,
+        "Name": "Tp. Cao Lãnh",
+        "CityId": 239
+      },
+      {
+        "Id": 290,
+        "Name": "Tp. Sa Đéc",
+        "CityId": 239
+      },
+      {
+        "Id": 291,
+        "Name": "Thị Xã Hồng Ngự",
+        "CityId": 239
+      },
+      {
+        "Id": 292,
+        "Name": "Huyện Cao Lãnh",
+        "CityId": 239
+      },
+      {
+        "Id": 293,
+        "Name": "Huyện Châu Thành",
+        "CityId": 239
+      },
+      {
+        "Id": 294,
+        "Name": "Huyện Hồng Ngự",
+        "CityId": 239
+      },
+      {
+        "Id": 295,
+        "Name": "Huyện Lai Vung",
+        "CityId": 239
+      },
+      {
+        "Id": 296,
+        "Name": "Huyện Lấp Vò",
+        "CityId": 239
+      },
+      {
+        "Id": 297,
+        "Name": "Huyện Tam Nông",
+        "CityId": 239
+      },
+      {
+        "Id": 298,
+        "Name": "Huyện Tân Hồng",
+        "CityId": 239
+      },
+      {
+        "Id": 299,
+        "Name": "Huyện Thanh Bình",
+        "CityId": 239
+      },
+      {
+        "Id": 300,
+        "Name": "Huyện Tháp Mười",
+        "CityId": 239
+      }
+    ]
+  },
+  {
+    "Id": 232,
+    "CountryId": 86,
+    "Name": "Bình Phước",
+    "UrlRewriteName": "binh-phuoc",
+    "Selected": false,
+    "RestaurantCount": 1717,
+    "ReviewCount": 486,
+    "DisplayName": "Bình Phước",
+    "DisplayNameEn": "Binh Phuoc",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/binh-phuoc",
+    "Districts": [
+      {
+        "Id": 129,
+        "Name": "Thị xã Đồng Xoài",
+        "CityId": 232
+      },
+      {
+        "Id": 130,
+        "Name": "Thị Xã Bình Long",
+        "CityId": 232
+      },
+      {
+        "Id": 131,
+        "Name": "Thị Xã Phước Long",
+        "CityId": 232
+      },
+      {
+        "Id": 132,
+        "Name": "Huyện Bù Đăng",
+        "CityId": 232
+      },
+      {
+        "Id": 133,
+        "Name": "Huyện Bù Đốp",
+        "CityId": 232
+      },
+      {
+        "Id": 134,
+        "Name": "Huyện Bù Gia Mập",
+        "CityId": 232
+      },
+      {
+        "Id": 135,
+        "Name": "Huyện Chơn Thành",
+        "CityId": 232
+      },
+      {
+        "Id": 136,
+        "Name": "Huyện Đồng Phú",
+        "CityId": 232
+      },
+      {
+        "Id": 137,
+        "Name": "Huyện Hớn Quản",
+        "CityId": 232
+      },
+      {
+        "Id": 138,
+        "Name": "Huyện Lộc Ninh",
+        "CityId": 232
+      },
+      {
+        "Id": 1261,
+        "Name": "Huyện Phú Riềng",
+        "CityId": 232
+      }
+    ]
+  },
+  {
+    "Id": 234,
+    "CountryId": 86,
+    "Name": "Cà Mau",
+    "UrlRewriteName": "ca-mau",
+    "Selected": false,
+    "RestaurantCount": 1524,
+    "ReviewCount": 799,
+    "DisplayName": "Cà Mau",
+    "DisplayNameEn": "Ca Mau",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/ca-mau",
+    "Districts": [
+      {
+        "Id": 237,
+        "Name": "Thành Phố Cà Mau",
+        "CityId": 234
+      },
+      {
+        "Id": 238,
+        "Name": "Huyện Đầm Dơi",
+        "CityId": 234
+      },
+      {
+        "Id": 239,
+        "Name": "Huyện Ngọc Hiển",
+        "CityId": 234
+      },
+      {
+        "Id": 240,
+        "Name": "Huyện Cái Nước",
+        "CityId": 234
+      },
+      {
+        "Id": 241,
+        "Name": "Huyện Trần Văn Thời",
+        "CityId": 234
+      },
+      {
+        "Id": 242,
+        "Name": "Huyện U Minh",
+        "CityId": 234
+      },
+      {
+        "Id": 243,
+        "Name": "Huyện Thới Bình",
+        "CityId": 234
+      },
+      {
+        "Id": 244,
+        "Name": "Huyện Năm Căn",
+        "CityId": 234
+      },
+      {
+        "Id": 245,
+        "Name": "Huyện Phú Tân",
+        "CityId": 234
+      }
+    ]
+  },
+  {
+    "Id": 262,
+    "CountryId": 86,
+    "Name": "Quảng Bình",
+    "UrlRewriteName": "quang-binh",
+    "Selected": false,
+    "RestaurantCount": 1431,
+    "ReviewCount": 1822,
+    "DisplayName": "Quảng Bình",
+    "DisplayNameEn": "Quang Binh",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/quang-binh",
+    "Districts": [
+      {
+        "Id": 705,
+        "Name": "Tp. Đồng Hới",
+        "CityId": 262
+      },
+      {
+        "Id": 1267,
+        "Name": "Thị Xã Ba Đồn",
+        "CityId": 262
+      },
+      {
+        "Id": 593,
+        "Name": "Huyện Bố Trạch",
+        "CityId": 262
+      },
+      {
+        "Id": 594,
+        "Name": "Huyện Lệ Thủy",
+        "CityId": 262
+      },
+      {
+        "Id": 595,
+        "Name": "Huyện Minh Hóa",
+        "CityId": 262
+      },
+      {
+        "Id": 597,
+        "Name": "Huyện Quảng Ninh",
+        "CityId": 262
+      },
+      {
+        "Id": 596,
+        "Name": "Huyện Quảng Trạch",
+        "CityId": 262
+      },
+      {
+        "Id": 598,
+        "Name": "Huyện Tuyên Hóa",
+        "CityId": 262
+      }
+    ]
+  },
+  {
+    "Id": 229,
+    "CountryId": 86,
+    "Name": "Bến Tre",
+    "UrlRewriteName": "ben-tre",
+    "Selected": false,
+    "RestaurantCount": 1393,
+    "ReviewCount": 1184,
+    "DisplayName": "Bến Tre",
+    "DisplayNameEn": "Ben Tre",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/ben-tre",
+    "Districts": [
+      {
+        "Id": 149,
+        "Name": "Thành Phố Bến Tre",
+        "CityId": 229
+      },
+      {
+        "Id": 150,
+        "Name": "Huyện Ba Tri",
+        "CityId": 229
+      },
+      {
+        "Id": 151,
+        "Name": "Huyện Bình Đại",
+        "CityId": 229
+      },
+      {
+        "Id": 152,
+        "Name": "Huyện Châu Thành",
+        "CityId": 229
+      },
+      {
+        "Id": 153,
+        "Name": "Huyện Chợ Lách",
+        "CityId": 229
+      },
+      {
+        "Id": 154,
+        "Name": "Huyện Giồng Trôm",
+        "CityId": 229
+      },
+      {
+        "Id": 155,
+        "Name": "Huyện Mỏ Cày Bắc",
+        "CityId": 229
+      },
+      {
+        "Id": 156,
+        "Name": "Huyện Mỏ Cày Nam",
+        "CityId": 229
+      },
+      {
+        "Id": 157,
+        "Name": "Huyện Thạnh Phú",
+        "CityId": 229
+      }
+    ]
+  },
+  {
+    "Id": 266,
+    "CountryId": 86,
+    "Name": "Quảng Trị",
+    "UrlRewriteName": "quang-tri",
+    "Selected": false,
+    "RestaurantCount": 1328,
+    "ReviewCount": 698,
+    "DisplayName": "Quảng Trị",
+    "DisplayNameEn": "Quang Tri",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/quang-tri",
+    "Districts": [
+      {
+        "Id": 537,
+        "Name": "Thành Phố Đông Hà",
+        "CityId": 266
+      },
+      {
+        "Id": 538,
+        "Name": "Thị Xã Quảng Trị",
+        "CityId": 266
+      },
+      {
+        "Id": 539,
+        "Name": "Huyện Cam Lộ",
+        "CityId": 266
+      },
+      {
+        "Id": 540,
+        "Name": "Huyện Cồn Cỏ",
+        "CityId": 266
+      },
+      {
+        "Id": 541,
+        "Name": "Huyện Đa Krông",
+        "CityId": 266
+      },
+      {
+        "Id": 542,
+        "Name": "Huyện Gio Linh",
+        "CityId": 266
+      },
+      {
+        "Id": 543,
+        "Name": "Huyện Hải Lăng",
+        "CityId": 266
+      },
+      {
+        "Id": 544,
+        "Name": "Huyện Hướng Hóa",
+        "CityId": 266
+      },
+      {
+        "Id": 545,
+        "Name": "Huyện Triệu Phong",
+        "CityId": 266
+      },
+      {
+        "Id": 546,
+        "Name": "Huyện Vĩnh Linh",
+        "CityId": 266
+      }
+    ]
+  },
+  {
+    "Id": 246,
+    "CountryId": 86,
+    "Name": "Hòa Bình",
+    "UrlRewriteName": "hoa-binh",
+    "Selected": false,
+    "RestaurantCount": 1292,
+    "ReviewCount": 306,
+    "DisplayName": "Hòa Bình",
+    "DisplayNameEn": "Hoa Binh",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/hoa-binh",
+    "Districts": [
+      {
+        "Id": 663,
+        "Name": "Tp. Hòa Bình",
+        "CityId": 246
+      },
+      {
+        "Id": 665,
+        "Name": "Huyện Cao Phong",
+        "CityId": 246
+      },
+      {
+        "Id": 666,
+        "Name": "Huyện Đà Bắc",
+        "CityId": 246
+      },
+      {
+        "Id": 667,
+        "Name": "Huyện Kim Bôi",
+        "CityId": 246
+      },
+      {
+        "Id": 668,
+        "Name": "Huyện Kỳ Sơn",
+        "CityId": 246
+      },
+      {
+        "Id": 669,
+        "Name": "Huyện Lạc Sơn",
+        "CityId": 246
+      },
+      {
+        "Id": 670,
+        "Name": "Huyện Lạc Thủy",
+        "CityId": 246
+      },
+      {
+        "Id": 664,
+        "Name": "Huyện Lương Sơn",
+        "CityId": 246
+      },
+      {
+        "Id": 671,
+        "Name": "Huyện Mai Châu",
+        "CityId": 246
+      },
+      {
+        "Id": 672,
+        "Name": "Huyện Tân Lạc",
+        "CityId": 246
+      },
+      {
+        "Id": 673,
+        "Name": "Huyện Yên Thủy",
+        "CityId": 246
+      },
+      {
+        "Id": 1258,
+        "Name": "Tân Thịnh",
+        "CityId": 246
+      }
+    ]
+  },
+  {
+    "Id": 278,
+    "CountryId": 86,
+    "Name": "Vĩnh Phúc",
+    "UrlRewriteName": "vinh-phuc",
+    "Selected": false,
+    "RestaurantCount": 1277,
+    "ReviewCount": 621,
+    "DisplayName": "Vĩnh Phúc",
+    "DisplayNameEn": "Vinh Phuc",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/vinh-phuc",
+    "Districts": [
+      {
+        "Id": 473,
+        "Name": "Tp. Vĩnh Yên",
+        "CityId": 278
+      },
+      {
+        "Id": 474,
+        "Name": "Thị Xã Phúc Yên",
+        "CityId": 278
+      },
+      {
+        "Id": 475,
+        "Name": "Huyện Bình Xuyên",
+        "CityId": 278
+      },
+      {
+        "Id": 476,
+        "Name": "Huyện Lập Thạch",
+        "CityId": 278
+      },
+      {
+        "Id": 477,
+        "Name": "Huyện Sông Lô",
+        "CityId": 278
+      },
+      {
+        "Id": 479,
+        "Name": "Huyện Tam Đảo",
+        "CityId": 278
+      },
+      {
+        "Id": 478,
+        "Name": "Huyện Tam Dương",
+        "CityId": 278
+      },
+      {
+        "Id": 480,
+        "Name": "Huyện Vĩnh Tường",
+        "CityId": 278
+      },
+      {
+        "Id": 481,
+        "Name": "Huyên Yên Lạc",
+        "CityId": 278
+      }
+    ]
+  },
+  {
+    "Id": 267,
+    "CountryId": 86,
+    "Name": "Sóc Trăng",
+    "UrlRewriteName": "soc-trang",
+    "Selected": false,
+    "RestaurantCount": 1222,
+    "ReviewCount": 721,
+    "DisplayName": "Sóc Trăng",
+    "DisplayNameEn": "Soc Trang",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/soc-trang",
+    "Districts": [
+      {
+        "Id": 516,
+        "Name": "Tp. Sóc Trăng",
+        "CityId": 267
+      },
+      {
+        "Id": 522,
+        "Name": "Thị Xã Ngã Năm",
+        "CityId": 267
+      },
+      {
+        "Id": 524,
+        "Name": "Thị Xã Vĩnh Châu",
+        "CityId": 267
+      },
+      {
+        "Id": 525,
+        "Name": "Huyện Châu Thành",
+        "CityId": 267
+      },
+      {
+        "Id": 517,
+        "Name": "Cù Lao Dung",
+        "CityId": 267
+      },
+      {
+        "Id": 518,
+        "Name": "Huyện Kế Sách",
+        "CityId": 267
+      },
+      {
+        "Id": 519,
+        "Name": "Huyện Long Phú",
+        "CityId": 267
+      },
+      {
+        "Id": 520,
+        "Name": "Huyện Mỹ Tú",
+        "CityId": 267
+      },
+      {
+        "Id": 521,
+        "Name": "Huyện Mỹ Xuyên",
+        "CityId": 267
+      },
+      {
+        "Id": 523,
+        "Name": "Huyện Thạnh Trị",
+        "CityId": 267
+      },
+      {
+        "Id": 526,
+        "Name": "Huyện Trần Đề",
+        "CityId": 267
+      }
+    ]
+  },
+  {
+    "Id": 275,
+    "CountryId": 86,
+    "Name": "Trà Vinh",
+    "UrlRewriteName": "tra-vinh",
+    "Selected": false,
+    "RestaurantCount": 1163,
+    "ReviewCount": 635,
+    "DisplayName": "Trà Vinh",
+    "DisplayNameEn": "Tra Vinh",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/tra-vinh",
+    "Districts": [
+      {
+        "Id": 421,
+        "Name": "Tp. Trà Vinh",
+        "CityId": 275
+      },
+      {
+        "Id": 428,
+        "Name": "Thị Xã Duyên Hải",
+        "CityId": 275
+      },
+      {
+        "Id": 1274,
+        "Name": "Huyện Duyên Hải",
+        "CityId": 275
+      },
+      {
+        "Id": 422,
+        "Name": "Huyện Càng Long",
+        "CityId": 275
+      },
+      {
+        "Id": 424,
+        "Name": "Huyện Cầu Kè",
+        "CityId": 275
+      },
+      {
+        "Id": 426,
+        "Name": "Huyện Cầu Ngang",
+        "CityId": 275
+      },
+      {
+        "Id": 423,
+        "Name": "Huyện Châu Thành",
+        "CityId": 275
+      },
+      {
+        "Id": 425,
+        "Name": "Huyện Tiểu Cần",
+        "CityId": 275
+      },
+      {
+        "Id": 427,
+        "Name": "Huyện Trà Cú",
+        "CityId": 275
+      }
+    ]
+  },
+  {
+    "Id": 270,
+    "CountryId": 86,
+    "Name": "Thái Bình",
+    "UrlRewriteName": "thai-binh",
+    "Selected": false,
+    "RestaurantCount": 1093,
+    "ReviewCount": 462,
+    "DisplayName": "Thái Bình",
+    "DisplayNameEn": "Thai Binh",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/thai-binh",
+    "Districts": [
+      {
+        "Id": 497,
+        "Name": "Tp. Thái Bình",
+        "CityId": 270
+      },
+      {
+        "Id": 498,
+        "Name": "Huyện Đông Hưng",
+        "CityId": 270
+      },
+      {
+        "Id": 499,
+        "Name": "Huyện Hưng Hà",
+        "CityId": 270
+      },
+      {
+        "Id": 500,
+        "Name": "Huyện Kiến Xương",
+        "CityId": 270
+      },
+      {
+        "Id": 1272,
+        "Name": "Huyện Quỳnh Côi",
+        "CityId": 270
+      },
+      {
+        "Id": 501,
+        "Name": "Huyện Quỳnh Phụ",
+        "CityId": 270
+      },
+      {
+        "Id": 502,
+        "Name": "Huyện Thái Thụy",
+        "CityId": 270
+      },
+      {
+        "Id": 503,
+        "Name": "Huyện Tiền Hải",
+        "CityId": 270
+      },
+      {
+        "Id": 504,
+        "Name": "Huyện Vũ Thư",
+        "CityId": 270
+      }
+    ]
+  },
+  {
+    "Id": 259,
+    "CountryId": 86,
+    "Name": "Ninh Thuận",
+    "UrlRewriteName": "ninh-thuan",
+    "Selected": false,
+    "RestaurantCount": 1075,
+    "ReviewCount": 2165,
+    "DisplayName": "Ninh Thuận",
+    "DisplayNameEn": "Ninh Thuan",
+    "RegionId": 1,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/ninh-thuan",
+    "Districts": [
+      {
+        "Id": 621,
+        "Name": "Tp. Phan Rang-Tháp Chàm",
+        "CityId": 259
+      },
+      {
+        "Id": 622,
+        "Name": "Huyện Bác Ái",
+        "CityId": 259
+      },
+      {
+        "Id": 623,
+        "Name": "Huyện Ninh Hải",
+        "CityId": 259
+      },
+      {
+        "Id": 624,
+        "Name": "Huyện Ninh Phước",
+        "CityId": 259
+      },
+      {
+        "Id": 625,
+        "Name": "Huyện Ninh Sơn",
+        "CityId": 259
+      },
+      {
+        "Id": 626,
+        "Name": "Huyện Thuận Bắc",
+        "CityId": 259
+      },
+      {
+        "Id": 627,
+        "Name": "Huyện Thuận Nam",
+        "CityId": 259
+      }
+    ]
+  },
+  {
+    "Id": 258,
+    "CountryId": 86,
+    "Name": "Ninh Bình",
+    "UrlRewriteName": "ninh-binh",
+    "Selected": false,
+    "RestaurantCount": 1067,
+    "ReviewCount": 1042,
+    "DisplayName": "Ninh Bình",
+    "DisplayNameEn": "Ninh Binh",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/ninh-binh",
+    "Districts": [
+      {
+        "Id": 655,
+        "Name": "Thành Phố Ninh Bình",
+        "CityId": 258
+      },
+      {
+        "Id": 656,
+        "Name": "Thành Phố Tam Điệp",
+        "CityId": 258
+      },
+      {
+        "Id": 657,
+        "Name": "Huyện Gia Viễn",
+        "CityId": 258
+      },
+      {
+        "Id": 658,
+        "Name": "Huyện Hoa Lư",
+        "CityId": 258
+      },
+      {
+        "Id": 659,
+        "Name": "Huyện Kim Sơn",
+        "CityId": 258
+      },
+      {
+        "Id": 660,
+        "Name": "Huyện Nho Quan",
+        "CityId": 258
+      },
+      {
+        "Id": 661,
+        "Name": "Huyện Yên Khánh",
+        "CityId": 258
+      },
+      {
+        "Id": 662,
+        "Name": "Huyện Yên Mô",
+        "CityId": 258
+      }
+    ]
+  },
+  {
+    "Id": 227,
+    "CountryId": 86,
+    "Name": "Bắc Giang",
+    "UrlRewriteName": "bac-giang",
+    "Selected": false,
+    "RestaurantCount": 987,
+    "ReviewCount": 788,
+    "DisplayName": "Bắc Giang",
+    "DisplayNameEn": "Bac Giang",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/bac-giang",
+    "Districts": [
+      {
+        "Id": 206,
+        "Name": "Tp. Bắc Giang",
+        "CityId": 227
+      },
+      {
+        "Id": 210,
+        "Name": "Huyện Hiệp Hoà",
+        "CityId": 227
+      },
+      {
+        "Id": 211,
+        "Name": "Huyện Lạng Giang",
+        "CityId": 227
+      },
+      {
+        "Id": 213,
+        "Name": "Huyện Lục Nam",
+        "CityId": 227
+      },
+      {
+        "Id": 209,
+        "Name": "Huyện Lục Ngạn",
+        "CityId": 227
+      },
+      {
+        "Id": 212,
+        "Name": "Huyện Sơn Động",
+        "CityId": 227
+      },
+      {
+        "Id": 208,
+        "Name": "Huyện Tân Yên",
+        "CityId": 227
+      },
+      {
+        "Id": 214,
+        "Name": "Huyện Việt Yên",
+        "CityId": 227
+      },
+      {
+        "Id": 215,
+        "Name": "Huyện Yên Dũng",
+        "CityId": 227
+      },
+      {
+        "Id": 207,
+        "Name": "Huyện Yên Thế",
+        "CityId": 227
+      }
+    ]
+  },
+  {
+    "Id": 225,
+    "CountryId": 86,
+    "Name": "Bạc Liêu",
+    "UrlRewriteName": "bac-lieu",
+    "Selected": false,
+    "RestaurantCount": 976,
+    "ReviewCount": 940,
+    "DisplayName": "Bạc Liêu",
+    "DisplayNameEn": "Bac Lieu",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/bac-lieu",
+    "Districts": [
+      {
+        "Id": 160,
+        "Name": "Thành Phố Bạc Liêu",
+        "CityId": 225
+      },
+      {
+        "Id": 161,
+        "Name": "Huyện Phước Long",
+        "CityId": 225
+      },
+      {
+        "Id": 162,
+        "Name": "Huyện Hồng Dân",
+        "CityId": 225
+      },
+      {
+        "Id": 163,
+        "Name": "Huyện Vĩnh Lợi",
+        "CityId": 225
+      },
+      {
+        "Id": 164,
+        "Name": "Thị Xã Giá Rai",
+        "CityId": 225
+      },
+      {
+        "Id": 165,
+        "Name": "Huyện Đông Hải",
+        "CityId": 225
+      },
+      {
+        "Id": 166,
+        "Name": "Huyện Hòa Bình",
+        "CityId": 225
+      }
+    ]
+  },
+  {
+    "Id": 247,
+    "CountryId": 86,
+    "Name": "Hưng Yên",
+    "UrlRewriteName": "hung-yen",
+    "Selected": false,
+    "RestaurantCount": 869,
+    "ReviewCount": 259,
+    "DisplayName": "Hưng Yên",
+    "DisplayNameEn": "Hung Yen",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/hung-yen",
+    "Districts": [
+      {
+        "Id": 395,
+        "Name": "Thành Phố Hưng Yên",
+        "CityId": 247
+      },
+      {
+        "Id": 396,
+        "Name": "Huyện Ân Thi",
+        "CityId": 247
+      },
+      {
+        "Id": 397,
+        "Name": "Huyện Khoái Châu",
+        "CityId": 247
+      },
+      {
+        "Id": 398,
+        "Name": "Huyện Kim Động",
+        "CityId": 247
+      },
+      {
+        "Id": 399,
+        "Name": "Huyện Mỹ Hào",
+        "CityId": 247
+      },
+      {
+        "Id": 400,
+        "Name": "Huyện Phù Cừ",
+        "CityId": 247
+      },
+      {
+        "Id": 401,
+        "Name": "Huyện Tiên Lữ",
+        "CityId": 247
+      },
+      {
+        "Id": 402,
+        "Name": "Huyện Văn Giang",
+        "CityId": 247
+      },
+      {
+        "Id": 403,
+        "Name": "Huyện Văn Lâm",
+        "CityId": 247
+      },
+      {
+        "Id": 404,
+        "Name": "Huyện Yên Mỹ",
+        "CityId": 247
+      }
+    ]
+  },
+  {
+    "Id": 243,
+    "CountryId": 86,
+    "Name": "Hà Tĩnh",
+    "UrlRewriteName": "ha-tinh",
+    "Selected": false,
+    "RestaurantCount": 769,
+    "ReviewCount": 488,
+    "DisplayName": "Hà Tĩnh",
+    "DisplayNameEn": "Ha Tinh",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/ha-tinh",
+    "Districts": [
+      {
+        "Id": 374,
+        "Name": "Thành Phố Hà Tĩnh",
+        "CityId": 243
+      },
+      {
+        "Id": 375,
+        "Name": "Thị Xã Hồng Lĩnh",
+        "CityId": 243
+      },
+      {
+        "Id": 376,
+        "Name": "Huyện Cẩm Xuyên",
+        "CityId": 243
+      },
+      {
+        "Id": 377,
+        "Name": "Huyện Can Lộc",
+        "CityId": 243
+      },
+      {
+        "Id": 378,
+        "Name": "Huyện Đức Thọ",
+        "CityId": 243
+      },
+      {
+        "Id": 379,
+        "Name": "Huyện Hương Khê",
+        "CityId": 243
+      },
+      {
+        "Id": 380,
+        "Name": "Huyện Hương Sơn",
+        "CityId": 243
+      },
+      {
+        "Id": 381,
+        "Name": "Thị Xã Kỳ Anh",
+        "CityId": 243
+      },
+      {
+        "Id": 382,
+        "Name": "Huyện Nghi Xuân",
+        "CityId": 243
+      },
+      {
+        "Id": 383,
+        "Name": "Huyện Thạch Hà",
+        "CityId": 243
+      },
+      {
+        "Id": 384,
+        "Name": "Huyện Vũ Quang",
+        "CityId": 243
+      },
+      {
+        "Id": 385,
+        "Name": "Huyện Lộc Hà",
+        "CityId": 243
+      },
+      {
+        "Id": 1270,
+        "Name": "Huyện Kỳ Anh",
+        "CityId": 243
+      }
+    ]
+  },
+  {
+    "Id": 260,
+    "CountryId": 86,
+    "Name": "Phú Thọ",
+    "UrlRewriteName": "phu-tho",
+    "Selected": false,
+    "RestaurantCount": 661,
+    "ReviewCount": 367,
+    "DisplayName": "Phú Thọ",
+    "DisplayNameEn": "Phu Tho",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/phu-tho",
+    "Districts": [
+      {
+        "Id": 608,
+        "Name": "Tp. Việt Trì",
+        "CityId": 260
+      },
+      {
+        "Id": 609,
+        "Name": "Thị Xã Phú Thọ",
+        "CityId": 260
+      },
+      {
+        "Id": 610,
+        "Name": "Huyện Cẩm Khê",
+        "CityId": 260
+      },
+      {
+        "Id": 611,
+        "Name": "Huyện Đoan Hùng",
+        "CityId": 260
+      },
+      {
+        "Id": 612,
+        "Name": "Huyện Hạ Hòa",
+        "CityId": 260
+      },
+      {
+        "Id": 613,
+        "Name": "Huyện Lâm Thao",
+        "CityId": 260
+      },
+      {
+        "Id": 614,
+        "Name": "Huyện Phù Ninh",
+        "CityId": 260
+      },
+      {
+        "Id": 615,
+        "Name": "Huyện Tam Nông",
+        "CityId": 260
+      },
+      {
+        "Id": 616,
+        "Name": "Huyện Tân Sơn",
+        "CityId": 260
+      },
+      {
+        "Id": 617,
+        "Name": "Huyện Thanh Ba",
+        "CityId": 260
+      },
+      {
+        "Id": 618,
+        "Name": "Huyện Thanh Sơn",
+        "CityId": 260
+      },
+      {
+        "Id": 619,
+        "Name": "Huyện Thanh Thủy",
+        "CityId": 260
+      },
+      {
+        "Id": 620,
+        "Name": "Huyện Yên Lập",
+        "CityId": 260
+      }
+    ]
+  },
+  {
+    "Id": 245,
+    "CountryId": 86,
+    "Name": "Hậu Giang",
+    "UrlRewriteName": "hau-giang",
+    "Selected": false,
+    "RestaurantCount": 652,
+    "ReviewCount": 282,
+    "DisplayName": "Hậu Giang",
+    "DisplayNameEn": "Hau Giang",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/hau-giang",
+    "Districts": [
+      {
+        "Id": 405,
+        "Name": "Thành Phố Vị Thanh",
+        "CityId": 245
+      },
+      {
+        "Id": 409,
+        "Name": "Thị Xã Long Mỹ",
+        "CityId": 245
+      },
+      {
+        "Id": 406,
+        "Name": "Thị Xã Ngã Bảy",
+        "CityId": 245
+      },
+      {
+        "Id": 407,
+        "Name": "Huyện Châu Thành",
+        "CityId": 245
+      },
+      {
+        "Id": 408,
+        "Name": "Huyện Châu Thành A",
+        "CityId": 245
+      },
+      {
+        "Id": 1271,
+        "Name": "Huyện Long Mỹ",
+        "CityId": 245
+      },
+      {
+        "Id": 410,
+        "Name": "Huyện Phụng Hiệp",
+        "CityId": 245
+      },
+      {
+        "Id": 411,
+        "Name": "Huyện Vị Thủy",
+        "CityId": 245
+      }
+    ]
+  },
+  {
+    "Id": 268,
+    "CountryId": 86,
+    "Name": "Sơn La",
+    "UrlRewriteName": "son-la",
+    "Selected": false,
+    "RestaurantCount": 442,
+    "ReviewCount": 200,
+    "DisplayName": "Sơn La",
+    "DisplayNameEn": "Son La",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/son-la",
+    "Districts": [
+      {
+        "Id": 505,
+        "Name": "Thành Phố Sơn La",
+        "CityId": 268
+      },
+      {
+        "Id": 506,
+        "Name": "Huyện Quỳnh Nhai",
+        "CityId": 268
+      },
+      {
+        "Id": 507,
+        "Name": "Huyện Mường La",
+        "CityId": 268
+      },
+      {
+        "Id": 508,
+        "Name": "Huyện Thuận Châu",
+        "CityId": 268
+      },
+      {
+        "Id": 509,
+        "Name": "Huyện Phù Yên",
+        "CityId": 268
+      },
+      {
+        "Id": 510,
+        "Name": "Huyện Bắc Yên",
+        "CityId": 268
+      },
+      {
+        "Id": 511,
+        "Name": "Huyện Mai Sơn",
+        "CityId": 268
+      },
+      {
+        "Id": 512,
+        "Name": "Huyện Sông Mã",
+        "CityId": 268
+      },
+      {
+        "Id": 513,
+        "Name": "Huyện Yên Châu",
+        "CityId": 268
+      },
+      {
+        "Id": 514,
+        "Name": "Huyện Mộc Châu",
+        "CityId": 268
+      },
+      {
+        "Id": 515,
+        "Name": "Huyện Sốp Cộp",
+        "CityId": 268
+      },
+      {
+        "Id": 1268,
+        "Name": "Huyện Vân Hồ",
+        "CityId": 268
+      }
+    ]
+  },
+  {
+    "Id": 252,
+    "CountryId": 86,
+    "Name": "Lạng Sơn",
+    "UrlRewriteName": "lang-son",
+    "Selected": false,
+    "RestaurantCount": 415,
+    "ReviewCount": 334,
+    "DisplayName": "Lạng Sơn",
+    "DisplayNameEn": "Lang Son",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/lang-son",
+    "Districts": [
+      {
+        "Id": 637,
+        "Name": "Thành Phố Lạng Sơn ",
+        "CityId": 252
+      },
+      {
+        "Id": 638,
+        "Name": "Huyện Tràng Định",
+        "CityId": 252
+      },
+      {
+        "Id": 639,
+        "Name": "Huyện Văn Lãng",
+        "CityId": 252
+      },
+      {
+        "Id": 640,
+        "Name": "Huyện Văn Quan",
+        "CityId": 252
+      },
+      {
+        "Id": 641,
+        "Name": "Huyện Bình Gia",
+        "CityId": 252
+      },
+      {
+        "Id": 642,
+        "Name": "Huyện Bắc Sơn",
+        "CityId": 252
+      },
+      {
+        "Id": 643,
+        "Name": "Huyện Hữu Lũng",
+        "CityId": 252
+      },
+      {
+        "Id": 644,
+        "Name": "Huyện Chi Lăng",
+        "CityId": 252
+      },
+      {
+        "Id": 645,
+        "Name": "Huyện Cao Lộc",
+        "CityId": 252
+      },
+      {
+        "Id": 646,
+        "Name": "Huyện Lộc Bình",
+        "CityId": 252
+      },
+      {
+        "Id": 647,
+        "Name": "Huyện Đình Lập",
+        "CityId": 252
+      }
+    ]
+  },
+  {
+    "Id": 237,
+    "CountryId": 86,
+    "Name": "Đắk Nông",
+    "UrlRewriteName": "dak-nong",
+    "Selected": false,
+    "RestaurantCount": 414,
+    "ReviewCount": 239,
+    "DisplayName": "Đắk Nông",
+    "DisplayNameEn": "Dak Nong",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/dak-nong",
+    "Districts": [
+      {
+        "Id": 339,
+        "Name": "Thị Xã Gia Nghĩa",
+        "CityId": 237
+      },
+      {
+        "Id": 340,
+        "Name": "Huyện Cư Jút",
+        "CityId": 237
+      },
+      {
+        "Id": 341,
+        "Name": "Huyện Đắk Glong",
+        "CityId": 237
+      },
+      {
+        "Id": 342,
+        "Name": "Huyện Đắk Mil",
+        "CityId": 237
+      },
+      {
+        "Id": 343,
+        "Name": "Huyện Đắk R'Lấp",
+        "CityId": 237
+      },
+      {
+        "Id": 344,
+        "Name": "Huyện Đắk Song",
+        "CityId": 237
+      },
+      {
+        "Id": 345,
+        "Name": "Huyện Krông Nô",
+        "CityId": 237
+      },
+      {
+        "Id": 346,
+        "Name": "Huyện Tuy Đức",
+        "CityId": 237
+      }
+    ]
+  },
+  {
+    "Id": 242,
+    "CountryId": 86,
+    "Name": "Hà Nam",
+    "UrlRewriteName": "ha-nam",
+    "Selected": false,
+    "RestaurantCount": 403,
+    "ReviewCount": 235,
+    "DisplayName": "Hà Nam",
+    "DisplayNameEn": "Ha Nam",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/ha-nam",
+    "Districts": [
+      {
+        "Id": 367,
+        "Name": "Thị Xã Phủ Lý",
+        "CityId": 242
+      },
+      {
+        "Id": 369,
+        "Name": "Huyện Bình Lục",
+        "CityId": 242
+      },
+      {
+        "Id": 370,
+        "Name": "Huyện Duy Tiên",
+        "CityId": 242
+      },
+      {
+        "Id": 371,
+        "Name": "Huyện Kim Bảng",
+        "CityId": 242
+      },
+      {
+        "Id": 372,
+        "Name": "Huyện Lý Nhân",
+        "CityId": 242
+      },
+      {
+        "Id": 373,
+        "Name": "Huyện Thanh Liêm",
+        "CityId": 242
+      }
+    ]
+  },
+  {
+    "Id": 241,
+    "CountryId": 86,
+    "Name": "Hà Giang",
+    "UrlRewriteName": "ha-giang",
+    "Selected": false,
+    "RestaurantCount": 361,
+    "ReviewCount": 283,
+    "DisplayName": "Hà Giang",
+    "DisplayNameEn": "Ha Giang",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/ha-giang",
+    "Districts": [
+      {
+        "Id": 356,
+        "Name": "Thành Phố Hà Giang",
+        "CityId": 241
+      },
+      {
+        "Id": 357,
+        "Name": "Huyện Bắc Mê",
+        "CityId": 241
+      },
+      {
+        "Id": 358,
+        "Name": "Huyện Bắc Quang",
+        "CityId": 241
+      },
+      {
+        "Id": 359,
+        "Name": "Huyện Đồng Văn",
+        "CityId": 241
+      },
+      {
+        "Id": 360,
+        "Name": "Huyện Hoàng Su Phì",
+        "CityId": 241
+      },
+      {
+        "Id": 361,
+        "Name": "Huyện Mèo Vạc",
+        "CityId": 241
+      },
+      {
+        "Id": 362,
+        "Name": "Huyện Quản Bạ",
+        "CityId": 241
+      },
+      {
+        "Id": 363,
+        "Name": "Huyện Quang Bình",
+        "CityId": 241
+      },
+      {
+        "Id": 364,
+        "Name": "Huyện Vị Xuyên",
+        "CityId": 241
+      },
+      {
+        "Id": 365,
+        "Name": "Huyện Xín Mần",
+        "CityId": 241
+      },
+      {
+        "Id": 366,
+        "Name": "Huyện Yên Minh",
+        "CityId": 241
+      }
+    ]
+  },
+  {
+    "Id": 276,
+    "CountryId": 86,
+    "Name": "Tuyên Quang",
+    "UrlRewriteName": "tuyen-quang",
+    "Selected": false,
+    "RestaurantCount": 286,
+    "ReviewCount": 60,
+    "DisplayName": "Tuyên Quang",
+    "DisplayNameEn": "Tuyen Quang",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/tuyen-quang",
+    "Districts": [
+      {
+        "Id": 491,
+        "Name": "Tp. Tuyên Quang",
+        "CityId": 276
+      },
+      {
+        "Id": 492,
+        "Name": "Huyện Chiêm Hóa",
+        "CityId": 276
+      },
+      {
+        "Id": 493,
+        "Name": "Huyện Hàm Yên",
+        "CityId": 276
+      },
+      {
+        "Id": 1269,
+        "Name": "Huyện Lâm Bình",
+        "CityId": 276
+      },
+      {
+        "Id": 494,
+        "Name": "Huyện Nà Hang",
+        "CityId": 276
+      },
+      {
+        "Id": 495,
+        "Name": "Huyện Sơn Dương",
+        "CityId": 276
+      },
+      {
+        "Id": 496,
+        "Name": "Huyện Yên Sơn",
+        "CityId": 276
+      }
+    ]
+  },
+  {
+    "Id": 279,
+    "CountryId": 86,
+    "Name": "Yên Bái",
+    "UrlRewriteName": "yen-bai",
+    "Selected": false,
+    "RestaurantCount": 255,
+    "ReviewCount": 70,
+    "DisplayName": "Yên Bái",
+    "DisplayNameEn": "Yen Bai",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/yen-bai",
+    "Districts": [
+      {
+        "Id": 456,
+        "Name": "Thành Phố Yên Bái",
+        "CityId": 279
+      },
+      {
+        "Id": 457,
+        "Name": "Thị Xã Nghĩa Lộ",
+        "CityId": 279
+      },
+      {
+        "Id": 458,
+        "Name": "Huyện Lục Yên",
+        "CityId": 279
+      },
+      {
+        "Id": 459,
+        "Name": "Huyện Mù Căng Chai",
+        "CityId": 279
+      },
+      {
+        "Id": 460,
+        "Name": "Huyện Trấn Yên",
+        "CityId": 279
+      },
+      {
+        "Id": 461,
+        "Name": "Huyện Trạm Tấu",
+        "CityId": 279
+      },
+      {
+        "Id": 462,
+        "Name": "Huyện Văn Chấn",
+        "CityId": 279
+      },
+      {
+        "Id": 463,
+        "Name": "Huyện Văn Yên",
+        "CityId": 279
+      },
+      {
+        "Id": 464,
+        "Name": "Huyện Yên Bình",
+        "CityId": 279
+      }
+    ]
+  },
+  {
+    "Id": 235,
+    "CountryId": 86,
+    "Name": "Cao Bằng",
+    "UrlRewriteName": "cao-bang",
+    "Selected": false,
+    "RestaurantCount": 185,
+    "ReviewCount": 162,
+    "DisplayName": "Cao Bằng",
+    "DisplayNameEn": "Cao Bang",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/cao-bang",
+    "Districts": [
+      {
+        "Id": 224,
+        "Name": "Tp. Cao Bằng",
+        "CityId": 235
+      },
+      {
+        "Id": 225,
+        "Name": "Huyện Bảo Lạc",
+        "CityId": 235
+      },
+      {
+        "Id": 226,
+        "Name": "Huyện Bảo Lâm",
+        "CityId": 235
+      },
+      {
+        "Id": 227,
+        "Name": "Huyện Hạ Lang",
+        "CityId": 235
+      },
+      {
+        "Id": 228,
+        "Name": "Huyện Hà Quảng",
+        "CityId": 235
+      },
+      {
+        "Id": 229,
+        "Name": "Huyện Hòa An",
+        "CityId": 235
+      },
+      {
+        "Id": 230,
+        "Name": "Huyện Nguyên Bình",
+        "CityId": 235
+      },
+      {
+        "Id": 231,
+        "Name": "Huyện Phục Hòa",
+        "CityId": 235
+      },
+      {
+        "Id": 232,
+        "Name": "Huyện Quảng Uyên",
+        "CityId": 235
+      },
+      {
+        "Id": 233,
+        "Name": "Huyện Thạch An",
+        "CityId": 235
+      },
+      {
+        "Id": 234,
+        "Name": "Huyện Thông Nông",
+        "CityId": 235
+      },
+      {
+        "Id": 235,
+        "Name": "Huyện Trà Lĩnh",
+        "CityId": 235
+      },
+      {
+        "Id": 236,
+        "Name": "Huyện Trùng Khánh",
+        "CityId": 235
+      }
+    ]
+  },
+  {
+    "Id": 226,
+    "CountryId": 86,
+    "Name": "Bắc Kạn",
+    "UrlRewriteName": "bac-kan",
+    "Selected": false,
+    "RestaurantCount": 119,
+    "ReviewCount": 341,
+    "DisplayName": "Bắc Kạn",
+    "DisplayNameEn": "Bac Kan",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/bac-kan",
+    "Districts": [
+      {
+        "Id": 198,
+        "Name": "Thành Phố Bắc Kạn",
+        "CityId": 226
+      },
+      {
+        "Id": 199,
+        "Name": "Huyện Ba Bể",
+        "CityId": 226
+      },
+      {
+        "Id": 200,
+        "Name": "Huyện Bạch Thông",
+        "CityId": 226
+      },
+      {
+        "Id": 201,
+        "Name": "Huyện Chợ Đồn",
+        "CityId": 226
+      },
+      {
+        "Id": 202,
+        "Name": "Huyện Chợ Mới",
+        "CityId": 226
+      },
+      {
+        "Id": 203,
+        "Name": "Huyện Na Rì",
+        "CityId": 226
+      },
+      {
+        "Id": 204,
+        "Name": "Huyện Ngân Sơn",
+        "CityId": 226
+      },
+      {
+        "Id": 205,
+        "Name": "Huyện Pắc Nặm",
+        "CityId": 226
+      }
+    ]
+  },
+  {
+    "Id": 251,
+    "CountryId": 86,
+    "Name": "Lai Châu",
+    "UrlRewriteName": "lai-chau",
+    "Selected": false,
+    "RestaurantCount": 111,
+    "ReviewCount": 14,
+    "DisplayName": "Lai Châu",
+    "DisplayNameEn": "Lai Chau",
+    "RegionId": 2,
+    "CountryName": "Vietnam",
+    "CountryDisplayOrder": 0,
+    "IsAppDefault": false,
+    "Url": "/lai-chau",
+    "Districts": [
+      {
+        "Id": 648,
+        "Name": "Thành Phố Lai Châu",
+        "CityId": 251
+      },
+      {
+        "Id": 649,
+        "Name": "Huyện Mường Tè",
+        "CityId": 251
+      },
+      {
+        "Id": 650,
+        "Name": "Huyện Phong Thổ",
+        "CityId": 251
+      },
+      {
+        "Id": 651,
+        "Name": "Huyện Sìn Hồ",
+        "CityId": 251
+      },
+      {
+        "Id": 652,
+        "Name": "Huyện Tam Đường",
+        "CityId": 251
+      },
+      {
+        "Id": 653,
+        "Name": "Huyện Than Uyên",
+        "CityId": 251
+      },
+      {
+        "Id": 654,
+        "Name": "Huyện Tân Uyên",
+        "CityId": 251
+      },
+      {
+        "Id": 1265,
+        "Name": "Huyện Nậm Nhùn",
+        "CityId": 251
+      }
+    ]
+  }
+]
